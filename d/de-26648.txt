@@ -1,0 +1,6342 @@
+De 
+
+
+ناظر مدرسة الحاسبة والتجارة العلا 
+وأستاذ الترجة والۃ US X.‏ عدرسة tal‏ پل isk‏ 
+
+
+- ر 
+
+
+قررت وزارة المعارف استعمال هذا pole d ot OJ‏ در 
+وق مدرسة المعلمين الما 
+
+
+cal الط‎ > 
+
+
+ديسمير سنة ۱٩۲‏ 
+
+
+SCIEN TIFT (4CHNICAL TERMS 
+DICTIONARY 
+
+
+InY 
+MOHA MED H^ [۷1 y- ERSS 
+Prir cip Higher Schoo! ot Accountancy and 8 
+
+
+"ix-Master ot Trars.ation and Method, 
+Ai,her Training College 
+
+
+Adup.2d vy the Ministr: uf Education for use in the 
+S: onday Schools and in ti^ Higher Training Collega 
+
+
+FOURTH EDITION. 
+
+
+actly Ano pale يطب من‎ 
+و‎ fw م درو‎ te, 
+
+
+2 fe i c 
+
+
+T ae 
+
+
+UE Xa لجار تكد‎ RAD 1 
+
+
+one "^ 24‏ تی 1 
+ناظر مدرسة الحاسبة والتجارة الملا 
+وأستاذ الترجة والتر بية العملية عدرسة الملمیت العالية سابقاً 
+
+
+آقررت وزارة المارف استسال هذا الكتاب فى مدارسها الثاثوية 
+وق مدرسة المعلمين Ul‏ 
+
+
+« الطبعة الرايمة € 
+
+
+‘SCIENTIFIC TECHNICAL TERMS 
+DICTIONARY 
+
+
+BY 
++۰ 
+
+
+Principal, Higher School of Accountancy and Commerce, 
+Ex-Master of Translation and Method, 
+Higher Training College 
+
+
+Adopted by the Ministry of Education for use In the 
+Secondary Schools and In the Higher Training College. 
+
+
+FOURTH EDITION. , 
+
+
+CHOC 
+
+
+دیسر سئة £ ۱۹۲ 
+
+
+القطاعات ib, A‏ 
+"m‏ اص الادة 
+تأثير القوى فى المادة 
+
+
+ارموز الكبميائية ... 
+
+
+: 
+CONTENTS 
+۵117113188716 sa یی سم تیم ھی یی لیم‎ I 
+ALGEBRA sis ہہ اص یہر ما‎ Sob de وو ھا عم‎ 
+GEOMETRY  .. یی‎ .. e e e s  3 
+TRIGONOMETRY |... پے‎ e 2 o tee 32 
+GEOMETRICAL CONICS الا سم ما‎ s s 34 
+PROPERTIES OF MATTER... 97 37 
+Dynamics & STATICS ۰ اف ایی بی‎ 47 
+11۲053087۸471708 |... اس‎ s ne ee e 54 
+LIGHT ... 2.2 sas cee tee e e se c c 4 
+SOUND  .. .. .. wee m wu wc. uv FG 
+MAGNETISM ضر‎ e لے حا‎ 3 eo sS 79 
+ELECTRICITY .. کہا‎ 2. e 2 2 o 3 
+CHEMISTRY  .. .. 4. 0 e s e o 9O 
+
+
+CHEMICAL SYMBOLS .. se .. ا‎ 0 TIS 
+
+
+me 
+
+
+ممم هه 2s‏ 
+هذا كتاب فى المصطلحات العلمية جمعت فيه ما يحتاج اليه 
+طالب العاوم باحدى الاغتين العربية والانجليزية و بود الاستغانة 
+چا أن فيه بالغ الأخرى دفمنى الى مه ما أحسة من الصعوابة 
+الق تعرض لطالب العلوم ودارسها فقد مضى زمان غير قصیز 
+coals‏ فى مصر تدرس بالفة الأجنبية وقد أصبحت وا د لله 
+تدرس بلفتها العريية و إذکانت مصر فى دورها الجديد ونہضتہا 
+Ball‏ غيرغنية عن آلکتب والصادر الأجنبية obe)‏ 
+يلنمس الطالب من هذا الكتاب بمش المعونة والله أسأل أن 
+ینفم به انه act‏ الدعاء 
+
+
+ينابر سنة ۱۹۱۳ 
+
+
+— Ill — 
+
+
+PREFACE 
+
+
+I have put together in this little pamphlet 
+some of the technical terms that confront the 
+student of Science in its diverse branches. 
+The lists are by no means exhaustive. They 
+contain the terms that are most necessary for 
+a student who studies Science in the one 
+language and wishes to refer to, or augment 
+his knowledge from parallel books in the other. 
+The present epoch is a very striking one in 
+the education of Egypt, inasmuch as scientific 
+subjects that have for long been taugbt in 
+English are now being taught in the vernacular 
+tongue. It is this new and critical situation 
+that has prompted me to publish this manual. 
+Seeing that Egypt, at the present stage is 
+totally dependent for her advancement in Science 
+upon foreign sources, I hope this book will 
+afford some real assistance to the students. 
+
+
+January, 1912 
+
+
+— ¥ - 
+
+
+مقدمة الطبعة iibi‏ 
+
+
+نفدت الطبعة الأولى من هذا الکتاب بد أن أُدی واجبة 
+في أحرج الواقف d. Listy‏ دور Jn‏ الى عصر الور 
+الجديد عصر اثقال العم والتعليم من الانجلیزیة الى العربية 
+فكان إذ ذاك ا حور الذى دار :عليه التعری بب ' والنواة li‏ 
+تجبعت ple‏ المادة العلمية الغزيرة الناطقة بلنة e‏ والان 
+وقد ازدهت العر ia‏ العلمية وأيلعت وانصقلت مصطلحانها بعد 
+أن تشذبت وتپذبت وجاء أوات الطبعة .الثالية. أثر ذلك 
+نظرنا فاذا الموقف لا يزال ge iie‏ 'حيث تلقین النشء 
+موم باللغة العربية d‏ الدارس yel‏ 4 ثم تالم طفرۃ واحدة 
+الى دزسہا دراسة موسمة ة بالغة الانليزية قى الدارس العالية 
+
+i ee‏ ذلك ED‏ يقيننا بفائدة | AS‏ وقيمته من الوجة 
+العامية tri‏ على إعادة wahl 43 LE i‏ التداول 
+والحديث السبل التناول وحن فی ذلك مدینون e‏ .من 
+عضدونا وآژرونا من مفنشى وزارة المعارف العظام "والاساتذة 
+guy‏ . 
+
+
+فرار سنة ۱۹۳۰ 
+
+
+PREFAGE TO SEGOND EDITION 
+
+
+The first edition of the book expired after it 
+had attained the ends for which it was designed. 
+It was weighed in the balance and tried in the 
+furnace under the most delicate and trying 
+conditions of a new era of learning in Egypt— 
+the era of adopting the Arabic language for the 
+teaching of Science in Secondary Schools. The 
+book has thus served as the pivot on which 
+turned all the technicalities of the scientific 
+translations and also as the nucleus round which 
+gathered rich and useful matter written in the 
+vernacular tongue. 
+
+
+Now that Arabic as the instrument of Science 
+has been so very well maishalled, and the 
+technical terms thereof have been well chiselled 
+and polished, we look round and find the situation 
+just as grave as when first started. The inculca- 
+tion of Science in the Secondary Schools by 
+means of the Arabic language is all of a sudden 
+changed into a higher and a more difficult course 
+in English in the Higher Colleges د-‎ fact which 
+necessitates the continuance and the amplification 
+of this book. At this juncture we deem our little 
+dictionary of the highest advantage and of the 
+greatest practical utility. We are emboldened 
+to issue our second edition embellished and 
+replete with all the new technical terms that have 
+naturally arisen during the processes of teaching 
+and translation. We are at the same time 
+highly indebted to all who were kind enough to 
+give a helping hand in the service of this general 
+cause—from the Inspectors of the Ministry to 
+the qualified Masters of Science in the Secondary 
+Schools. 
+
+
+February, 1920. 
+
+
+مت ]۷ — 
+
+
+ARITHMETÍC الاب‎ 
+
+
+عل المساب ARITHMETIC‏ 
+
+
+A 
+Abstract number عدد مبهم‎ 
+Acceptor معتمد الحوالة‎ 
+Addition e 
+Aliquot parts أجزاء متداخلة‎ 
+Amount 2.4 
+Annuitant , & .صاحب دفعة سنو‎ 
+Annuities . .دفعات سنوية‎ 
+Annuities certain دفعات سنویة محددة‎ 
+Annuities contingent دفعات سنو بة غير محددة‎ 
+Antecedent cai 
+Approximate, : T ۳ 
+Approximation A G wy" 
+Area .مساحة‎ 
+Assessment , مساومة - تقدير‎ 
+Assets ,عقار - أملاك - أصولا حل‎ 
+Associative law . قاون تنسيق الحدود‎ 
+Bank s مصرف‎ 
+Bank-cheque » -«شيك‎ iow على‎ J 
+Banker c To wale 
+Banker's discount i al 'حطيطة خارجية‎ 
+
+
+۳ : 1 وا‎ aot 
+Bank-notes . 00 » اوراق:مصرفیة -< بنك نوت‎ 
+
+
+ARITHMETIC ٦ 0 ا حساب‎ e 
+
+
+Bankrupt estates إفلاس‎ Me e عقار‎ 
+Base, (or radix) . أساس‎ 
+Bill of exchange سند حوالة — وثيقة‎ 
+Broker n" 
+Brokerage pera 
+0 ۰ 
+Capital sum JU راس‎ 
+Characteristic عدد بای‎ 
+Circulating (or repeating) decimal کسر دائر‎ 
+Closest Approximation . أقرب لقدیر‎ 
+Commercial discount ۱ تجارى‎ 
+
+
+Common factor (or measure) عامل أو قاسم مشترك‎ 
+
+
+Common logarithms یثمات عادية‎ se) 
+Common year سنة بسيطة‎ 
+Commutative law قانون تبديل ا حدود‎ 
+Compound amount حل مرکة‎ 
+Compound quantities أعداد منلسبة‎ 
+Compound proportion Sy تناسب‎ 
+Compounded ratios — ضرب‎ pele 
+Composite number عدد مرك‎ 
+Composition of ratios تركب النسپ‎ 
+Computation TEE 
+Concrete number عدد مميز‎ 
+Consequent تال‎ 
+
+
+قتصلید s‏ سندات الدين للوحد | Consols (Consolidated)‏ 
+
+
+للحكومة الاتجليزية . . 
+
+
+| 
+to 
+I 
+
+
+ARITHMETIC ساب‎ Jo 
+
+
+Consolidated annuities دفعات سنو ية موحدة‎ 
+Constant cat 
+Continued proportion تناسب متسلسل‎ 
+Cost price الشراء‎ of 
+Course or rate of exchange آلکیو‎ = dau سعر‎ 
+Cube root "d جذر‎ 
+Currency of a bill مدة الحوالة‎ 
+Current price l Jd السعر الجارى - السعر ا‎ 
+
+5 l 
+Days of grace (three days extension) ce RA dp 
+Debenture bonds سندات القرض‎ 
+Decimal (or denary) system الطريقة العشربة‎ 
+Decimal fraction T3 d لے‎ 
+Deferred shares مؤجلة‎ ec 
+Denominator ۱ مقام‎ 
+
+Difference method T2 التفاضل‎ a 
+Direct proportionality تناسب طردى‎ 
+Directly proportional A متناسب طر‎ 
+Discount (true) حطيطة داخلية أو حتیقة‎ 
+Discount for (cash) خصم على النقد‎ 
+Dissociation شریق‎ 
+Distributive law : قانون التوزیع‎ 
+Dividend ec مقسوم - ايراد السنة - ايراد‎ 
+
+
+عب وا سے 
+
+
+ARITHMETIC 
+
+
+Division 
+Divisor 
+Drawee 
+Drawer 
+Drawing a bill 
+
+
+Duplicate rotio 
+
+
+Endorse a bill 
+
+Equated time 
+
+Equality 
+
+Equivalence 
+
+Estate 
+
+Evaluation 
+
+Evolution 
+
+Exchange 
+
+Ex. div. (without dividend) 
+
+
+Expressed in its lowest terms 
+
+
+Extraction of roots 
+
+
+Extremes 
+
+
+Face value 
+Factor 
+Factorisation 
+
+
+Falling rate 
+
+
+Jo‏ الحساب 
+قسنة 
+مقسوم عليه 
+السحوب عليه 
+الساحب 
+
+
+تحرير وثيقة - lee‏ 
+
+
+EINEN ME: 
+
+
+جيل وثيقة 
+متوسط e) dp‏ 
+تساو 
+
+تكافؤ 
+
+عقار 
+
+تقدير - تسو يم 
+استخراج الجذور 
+مصارفة = dol.‏ 
+
+l غير ريح‎ o 
+
+مختزل الى أصغر حدیه 
+استخراج oH‏ 
+الطرفان 
+
+
+عامل 
+التحليل الى العوامل 
+السعر اطابط 
+
+
+ARITHMETIC 
+
+
+Fathom 
+
+Figures (or digits) 
+Figures of 1st. order 
+Figures of 2nd. order 
+Final amount 
+
+Fire insurance 
+Fraction 
+
+Fractional 
+
+Fund 
+
+
+Fundamental 
+
+
+Geometric mean 
+
+
+Greatest common factor 
+
+
+Home unit 
+
+
+Imperial tax 
+Improper fraction 
+Increments 
+
+Index 
+
+Index notation 
+Index laws 
+Inexact division 
+Infinite series 
+
+
+Insurance 
+
+
+G 
+
+وسط هندسى 
+H‏ 
+
+ilz. وحدة‎ 
+
+
+رموز أسية 
+
+قوانين القوى أو الأسس 
+
+قسمة ذات باق - قسمة غير حیحة 
+سلسلة Waly‏ 
+
+
+امین 
+
+
+ARITHMETIC 
+
+
+Insurance broker 
+Insurance company 
+
+
+Integer 
+
+
+Jo‏ ا ساب 
+”مسار تأمين 
+شركة تأمين 
+
+
+c oe 
+
+
+Integers as fractions, bi Ss کو ر‎ za على‎ ine? أعداد‎ 
+
+
+Integral operations 
+Interchange 
+
+Inverse 
+
+Invest 
+
+10۷201 
+
+Involution 
+
+Interpretatíon of a graph 
+Irrational numbers 
+
+
+Irreducible fractions 
+
+
+Leap year 
+
+Last common factor 
+Limit 
+
+Local rates 
+Logarithms 
+
+Long division 
+
+Long rate 
+
+Loss 
+
+
+Lunar 
+
+
+عمليات الأعداد الصحيحة 
+
+
+تبادل 
+تا 
+أودع - مر 
+
+مودع - مشمر 
+
+رفع القوی 
+
+dil eJ تفسير‎ 
+
+
+أعداد غير جذرية 
+
+
+کسور لا یکن اختزاطا . 
+
+
+ARITHMETIC 
+
+
+Mantissa | 
+Market price 
+Marking goods 
+Mature 
+
+Mean proportional 
+Means 
+Measure 
+Measures 
+Mensuration 
+Metric system 
+Mixed numbers 
+
+
+Mixed recurring decimals 
+
+
+Mixtures 
+Money 
+Monetary union 
+Multiple 
+Multiplicand 
+Multiplication 
+Multiplier 
+
+N 
+Nominal value 
+Notation 
+Numeration 
+
+
+Numerator 
+
+
+JL 
+
+
+tym‏ عشری 
+
+
+ML eli سعر السوق‎ 
+
+
+تنشين البضائم 
+ستحق e‏ 
+وسط متناسب 
+أوساط 
+
+قاسم - عامل 
+مقايس * 
+قياس المساحات والا جام 
+الطريقة المترية 
+عدد ce‏ وکر 
+کسور دائرة مركبة 
+الخلط وا cl‏ 
+
+عل 
+
+اتحاد العملة 
+مضاعف 
+
+
+عل امساپ ARITHMETIC‏ 
+
+
+0 
+Ordinary shares عادية‎ ec 
+P 
+Payee مستقید‎ — Pe 
+Payment by instalments الدفم بالتقسيط‎ 
+Percentage à 9A النسبة‎ - Su حساب‎ 
+Perpetual annuities ido & دفعات سنو‎ 
+Policy of insurance شرو ط التأمين‎ 
+Powers of numbers قوی الأعداد‎ 
+Plot a graph e 7 
+Preference shares ممتازة‎ ec 
+Premium مکسب - قسط التأمين‎ 
+Present worth قيمة حالية‎ 
+Prime cost ` T من‎ 
+Prime factors ٠ لية‎ PA عو‎ 
+Prime to each other أولية بعضها لبعض‎ 
+Prime numbers iJ أعداد أو‎ 
+Principal Ji ud; - الأصل‎ 
+Product حاصل ضرب‎ 
+Profit as 
+Proper fraction حقیق.‎ AA 
+Proportion l تناسب‎ 
+Proportional parts l أجزاء متناسبة‎ 
+Pure recurring decimal کسر دوری سيط‎ 
+
+
+E ل‎ 
+
+
+ARITHMETIC حساب‎ ge 
+
+
+Q 
+
+السعر اليوتى للاسهم Quotation‏ 
+خارج القسمة Quotient‏ 
+
+-R ۱ 
+Radix of system أساس العدية‎ 
+Rate per annum سعرالسنة - العدل‌السنوی‎ 
+Rate per cent العدل المثوى‎ - SU pa 
+Rateable value äs pal) قيمة قابلة‎ 
+Ratio . i3 
+
+
+Reduce fractions to a common denominator i 
+
+
+Reducing a fraction to its lowest terms 
+
+
+اختزال آلکسر الى P‏ حديه 
+
+Relative magnitude مقدار نسبى‎ 
+Relative motion حركة لسبية‎ 
+Remainder (or difference) — — فرق - باق طرح‎ 
+Representative fraction Je Js 
+Revolution (complete) دور کاملة‎ 
+Rising rate ` السعر الصاعد‎ 
+Roman notation العدية الوضعية الرومانية‎ 
+Rule of signs قانون الملامات‎ 
+
+S 
+
+Second proportional الثانى التناسب‎ 
+Selling price : cel سعر‎ 
+Share سہم‎ 
+Shareholders E مساهمون‎ 
+
+
+"ARITHMETIC 
+
+
+Short method of division 
+Simple interest 
+Simple proportion 
+Solar 
+Span 
+Species 
+Square root 
+Standard 
+Statistics 
+Stock 
+Stockbroker 
+Stock exchange 
+Subtraction 
+Subtrahend 
+Sum 
+Symbol 
+T 
+Tax 
+Terms of a fraction 
+
+
+Terms of a ratio 
+
+
+Terminating ‘or finite) decimals 
+
+
+Test of accuracy 
+
+
+Theoretical (or true) discount 
+
+
+Transaction 
+
+
+s-— 10 — 
+
+
+Je‏ سابِ: 
+الطريقة الختصرة لاقسمة 
+رڅ سيط 
+تناسب بسیط 
+
+
+^ 
+
+
+سار 
+
+معادن p um‏ 
+جذر تٹریی 
+
+أساس - وحدة 
+al‏ 
+
+AL. 
+
+مسار سندات 
+
+بورصة - نادى التجارة 
+طرح 
+
+مطروح 
+
+عابلجع - جوع erc‏ 
+
+
+رمز- علامة 
+
+
+ARITHMETIC 
+
+
+Trial figures 
+
+
+Underwriters 
+Unitary method 
+
+
+Unknown term 
+
+
+Variables 
+Volume 
+
+
+Vulgar fraction 
+
+
+Work 
+Work and supply 
+
+
+]وات 
+
+
+ALGEBRA P Je 
+
+
+ALGEBRA Jj! E 
+
+
+A 
+Absolute value مقدار مطلق‎ 
+Absolutely convergent مطلقة‎ i تقار‎ 
+Abstract quantities deg as 
+Addition e 
+Affixing a term A> إضافة‎ 
+Algebraical difference الفرق أو الفاضل ا بری‎ 
+` Alternately positive & negative, Jalil وسلى على‎ lel 
+Antecedent مقدم‎ 
+Arithmetical difference الفاضل الحسابى‎ FRE 
+Arithmetical progression المتوالية الحسابية أو العددية‎ 
+Arithmetic mean gi Lay 
+Ascending powers of a letter القوى التصاعدية حرف‎ 
+Assignable quantity مفروضة أو حسوسة‎ d 
+Asymptotes dy oll الخطوط‎ 
+Axis حور‎ 
+B 
+
+معادلة ذات الحدين Binomial equation‏ 
+عوامل ذات الحدين factors‏ « 
+نظرية ذات الحدین theorem‏ « 
+منسلسلة ذات series gahl‏ « 
+أقوا اس Brackets‏ 
+
+
+ajg 
+
+
+ALGEBRA 
+
+
+Calculation 
+
+Coincident points 
+Combinations 
+Combinations with repetition 
+Commensurable numbers 
+Common ratio 
+
+Coplex quantities 
+Concrete quantities 
+Conjugate expressions 
+Consecutive numbers 
+Consequent 
+
+Constants of a function 
+
+
+Continued fractions 
+
+
+« ` product 
+« proportion 
+Convergency 
+
+
+أساس المتوالية المددية 
+کات مرک 
+کیات مميزة 
+
+مقداران مترافقان 
+EU E‏ 
+
+Au 
+
+ثوابت الدالة 
+
+
+کسور متسلسلة 
+
+
+w 
+
+
+حاصل صرب جل ة کی" 
+
+
+تناسب متسلسل 
+
+
+تقارب 
+
+
+Convergency of continued fractions 
+
+
+Convergent series 
+Coordinates 
+Corresponding limitation 
+Cubic expression 
+
+Curves 
+
+Cyclical change 
+
+
+ار 48 یدنه 
+
+
+تقارب الکسور المتسلسلة . 
+
+
+متسلسلة تقاریة 
+الاخداثیات 
+
+التحديد المطابق 
+
+مقدار من الدرجة الثالثة 
+
+
+۶ 5 
+دائرى‎ g. 
+
+
+ALGEBRA. 
+
+
+Cyclic order 
+
+Cyclically symmetrical 
+D 
+
+Dependent events 
+
+
+Derived fiinctions 
+
+
+Descending powers of a letter 
+
+
+Determinants 
+
+Expansion of determinants 
+Different events 
+Differential calculus 
+Discontinuity 
+Discontinuous 
+
+Divergency 
+
+Divergent series 
+
+Division 
+
+
+Duplicate ratio 
+
+
+E 
+Element of determinant 
+Elimination 
+Elimination of a term 
+Enclosed in a bracket 
+Equate the value of 
+Equations 
+
+
+Equation of differences 
+
+
+— 14— 
+
+
+"m 
+TEE ترئیب‎ 
+
+
+(7b Jie 
+
+
+حوادث lean Loy‏ ببعض 
+
+
+دالات مشتقة 
+
+
+القوى التنازلیة GA‏ 
+
+
+محددات 
+
+فك الحددات 
+حوادث مختلفة 
+حساب التفاضل 
+عدم التواصل 
+غير متواصل 
+التباعد 
+
+متسلسلة تباعدیة 
+القسمة 
+
+النسبة التر یعیة 
+
+
+"m‏ الحددة 
+الحذف 
+
+MC 
+
+محصور بين قوسين 
+جعل مقدارمعادلال 
+معادلات f‏ 
+
+
+معادلة الفروق أو التفاضل 
+
+
+ALGEBRA. 
+
+
+Equation of the first degree 
+Equivalent equations 
+Event 
+Evolution 
+Examination of result 
+Exclusive events 
+Exponential series 
+Expressed 
+Expression 
+Extremes 
+
+F 
+Factors 
+Finding factors by inspection 
+
+
+Figurate numbers 
+
+
+abl de 
+معادلة من الدرجة الأولى‎ 
+CU المعادلات‎ 
+حادث - وقوع‎ 
+استخراج الجذور‎ 
+اختبار النايحة‎ 
+حو ادث متضادة‎ 
+منسلسلة أسية‎ 
+
+
+Xe معبر‎ - buda — ظاهر‎ 
+
+
+عبارة - مقدار 
+
+
+الطرفان 
+
+
+العوامل 
+aA‏ العوا امل محرد ان 
+أعداد شكلية 
+
+
+First element of continued fractions 
+الجزء الأول للكسور المنسلسلة‎ 
+First minor determinant JAX الجر الأصغر للمحدد‎ 
+
+
+First order of difference 
+Formula 
+
+Fractional indices 
+Function 
+
+
+Fundamental laws 
+
+
+General term 
+Generating function 
+
+
+— وا — 
+
+
+الرتبة الأولى للتفاضل 
+قانون 
+
+iS onl 
+
+دالة " 
+
+القواعد الأصاية 
+
+
+*. العام‎ ant 
+. الدالة المولدة‎ 
+
+
+ALGEBRA oll d 
+
+
+الوسط ا مندمسی Geometrical mean‏ 
+التوالية ا مندسیة Geometrical progression‏ 
+» سم Graph aul‏ 
+e JI‏ البيانى Graphical representation of function AY‏ 
+اکر مکر 20023 Greatest coefficient‏ 
+اکر حد Greatest term‏ 
+اکر قيمة أو مقدار Greatest value‏ 
+جموعة — Group iz‏ 
+i‏ الحدود Grouping of terms‏ 
+H‏ 
+ا متوالیة التوافقیة Harmonical progression‏ 
+الوسط التوافقی Harmonic mean‏ 
+عامل مشترك أعلى Highest common factor‏ 
+مقدار متحانس Homogeneous expression‏ 
+حواصل متجانسة Homogeneous products‏ 
+قطع زائد Hyperbola‏ 
+1 
+ماساو متطابق - متساو م كل الوجوه Identically equal‏ 
+متطابقة Identity‏ 
+Imaginary Ae‏ 
+مقڈر - ملحوظ Implied‏ 
+أعداد غير قابلة للقياس Incommensurable numbers‏ 
+معادلات متناغضة Inconsistent equations‏ 
+أقرب ما يمكن Indefinitely near‏ 
+مکر رات غير معینة Indeterminate coefficients‏ 
+
+
+— 16 — 
+
+
+ALGEBRA 
+
+
+Indeterminate equations 
+Indeterminate form 
+Index of a factor 
+Index law 
+Inequalities 
+Infinite 
+Insertion 
+Integral number 
+Intersection of graphs 
+Inverse operation 
+Inverse probability 
+Inversions 
+Investigation 
+Involution 
+Irrational roots 
+Isolated terms 
+
+L 
+Legitimacy 
+` Limiting value 
+Linear equations 
+Logarithmic series 
+Lowest common multiple 
+
+
+Lowest dimension 
+
+
+— 17 — 
+
+
+de‏ الجير 
+معادلات غير معينة 
+صورة غير معینة 
+أس العامل 
+قانون الس 
+متباينات 
+لا نہایة له - لا Je‏ 
+إدخال - وضع 
+عدد ce‏ 
+تقاطع ا لخطوط البيانية 
+العملية المکیة 
+Je‏ عکی 
+معکوسات 
+E‏ 
+رفع القوة 
+جذور ‘tle?‏ 
+
+
+حدود متفصلة 
+
+
+عدالة - لیاقة 
+القيمة النمائية 
+معادلات خطية 
+متسلسلة اوغار i£‏ 
+المضاعف المشترك الاصفر 
+أصغر بعد 
+
+(2) 
+
+
+ALGEBRA p" de 
+
+
+M 
+Maximum value اکر مقدار - التهاية العظمی‎ 
+Measurement قياس‎ 
+Members (or sides) of equation طرفا المعادلة‎ 
+. Method of differences TE" 
+
+
+Method of successive elimination الحذف المتوالى‎ ia 
+
+
+Method of indeterminate multipliers 
+
+
+طریقة العوامل الغیر العينة 
+
+
+Means أوساط‎ 
+Minimum value النهاية الصغرى‎ 
+Minor determinants الحددات الصغری‎ 
+Minor of the element of a determinant ۱ 
+JAA الجزء الاصغر للمحدد‎ 
+
+
+Mixed periodic continued fractions 
+
+
+کسور متسلسلة دورية مركية 
+
+
+Modulus ( Constant factor) معدل - قدر ثابت‎ 
+Modulus of complex quantity iS معدل آلکة‎ 
+Monomial expressions مقادیر ذات حد واحد‎ 
+Multinomial expressions. ركثيرة الحدود‎ polis 
+Multinomial theorem نظریة كثيرة الحدود‎ 
+Multiplication . الضرب‎ 
+N 
+Napierian logarithms ab Sle أوغار‎ 
+Natural logarithms لوغاریثمات طبيعية‎ 
+Negative quantity سالية‎ if 
+Non-periodic element جزء غير دوری‎ 
+
+
+—18— 
+
+
+ALGEBRA 
+
+
+Numerical coefficients 
+
+
+Numerical value 
+
+
+Oscillating series 
+
+
+Parabola 
+
+Partial quotients 
+Partial fractions 
+Penultimate convergent 
+Periodic continued fractions 
+Periodic element 
+Permutations 
+
+Pelygonal numbers 
+Positive quantity 
+Powers 
+
+Power of a binomial 
+Power of a letter 
+
+Prefix the sign of 
+Probability (or chance) 
+Probability of existence 
+Probability of testimony 
+Problems 
+
+Proof by induction 
+
+
+Proportion 
+
+
+— 19 — 
+
+
+عل اليد 
+مكررات عددية 
+
+
+مقدار رقی 
+متسلسلة مذبذبة 
+
+
+قطم مکافء ٭ 
+خوارج جزئية أو غير تامة 
+کسور > 
+
+UNS)‏ جاورۃ للأخيرة 
+کور Dedede‏ دورية 
+جز دوری 
+
+تبادیل 
+
+أعداد مضاعية 
+
+قوى 
+
+قوة GL‏ الحدود 
+
+قوة حرف 
+
+وضع العلامة قبل 
+احتال 
+
+احمال الوجود 
+
+OLY Se! 
+
+مسائل 
+
+البرهان پالاستنتاج 
+
+
+تتاسب 
+
+
+ALGEBRA 
+
+
+" 
+
+
+Quadratic expression 
+
+
+Q 
+
+
+مقدار أو عبارة من الدرجة اثانیة 
+
+
+معادلةمن‌الدرجة الثانية - العادلةالتر بيعية Quadratic equation‏ 
+
+
+Quadratic surd 
+
+
+Radix fraction 
+
+
+Ratio compounded of 
+
+
+Ratio of greater inequ ility 
+
+
+‘Ratio of less inequality 
+Rational expression 
+
+
+Rationalisation 
+
+
+R 
+
+
+Rationalisation of factors 
+
+
+Reciprocal equations 
+Reciprocal fraction 
+Recurring series 
+Reduction of fractions 
+Rejecting a factor 
+Restrictions 
+
+Roots of an equation 
+
+
+Rough approximation 
+
+
+Satisfying an equation 
+Scale of notation 
+
+
+Scale of relation 
+
+
+جذر e‏ من الدرجة الثانية 
+
+
+dud‏ جذری 
+lc‏ € 
+لسبه مر ۵* من 
+نسبة أكبر من واحد 
+نسبة أصغر من واحد 
+مقدار جذرى 
+mm‏ 
+حذف جذور العوامل 
+معادلات عكسية 
+p‏ 
+
+سرعکی = معکوس الكسر 
+سلسلة دائرة 
+Joel‏ الکسور 
+مال عامل 
+2,9 چ 
+جذور المعادلة 
+" تقدیر قرپی 
+حقیق العادلة 
+طر às‏ العدية 
+مقیاس الارتباط 
+
+
+Second element of continued fractions 
+
+
+الجزء الثانى لکسور المتسلسلة 
+
+
+0 — 
+
+
+ALGEBRA 
+
+
+Second minor determinants 
+
+
+dije 
+
+
+ا حددات الصغرى ذات الرتبة الثانية 
+
+
+Second order 
+Second order of difference 
+
+
+Series of linear numbers 
+
+
+Series of pentagonal numbers 
+
+
+Series of square numbers 
+
+
+Series of triangular numbers 
+
+
+Simple equations 
+
+
+الرتبة الثانية 
+
+JI‏ 2 الثانية لتفاضل 
+سلسلة أعداد خطية 
+3L.‏ أعداد dul‏ 
+سلسلة أعداد عر بعة 
+ساسلة أعداد idt,‏ 
+معادلات بسيطة 
+
+
+Simple continued periodie fractions 
+
+
+الكسور المنساسلة الدور 4 البسيطة 
+
+
+Simultaneous equations 
+Solving an equation 
+Subduplicate ratio 
+Substituting a value for 
+Subtraction 
+
+Summation of series 
+Sum of coefficients 
+Sum to infinity 
+
+Surds 
+
+Symbols 
+
+
+Symmetrical 
+Symmetrical expression 
+
+
+Synthetic division 
+
+
+i معادلات‎ 
+
+حل المعادلة 
+
+النسبة التریعیة الجذرية 
+استبدال مقدار بر 
+
+الطرح 
+
+جمع السلسلة 
+
+eue‏ آلکررات 
+
+حاصل e‏ حدود RIEN‏ لها 
+الجذور الصماء 
+
+رموز 
+
+Je 
+
+کا ال 
+
+Sy قسمة‎ 
+
+
+—91— 
+
+
+ALGEBRA P E 
+
+
+System of equations سلسلة معادلات‎ 
+
+System of numeration بقة العدیة‎ 
+T 
+
+Term حد‎ 
+
+Term of (n) dimensions (o) حد أبعاده‎ 
+
+
+Term of the highest dimension الحد ذو البعد الأعلى‎ 
+Time variations Ll اختلاف الأوقات - الاختلافات‎ 
+
+
+Transformation التحویل‎ 
+Transformation of equations نحو بل العادلات‎ 
+Transposition Jal 
+Trinomial expression Í ثلاثة حدود‎ SIS if 
+Triplicate ratio التكعيبية‎ à. 
+Turning value of a function IY القدار الاقلای‎ 
+Turning points نقط الانقلاب‎ 
+U 
+Unknown quantities محاهیل‎ 
+۷ 
+Vanishing of a certain value انعدام مقدار معين‎ 
+Variation as 
+Varying inversely Css متغير تغيراً‎ 
+
+
+— 22 — 
+
+
+GEOMETRY 
+
+
+GEOMETRY il P 
+
+
+A 
+
+
+Abscissa 
+
+Acute 
+
+Adjacent 
+
+Alternate 
+
+Altitude 
+
+Angle 
+
+Antecedent 
+
+Arc 
+
+Axis 
+
+Axis of perspective 
+
+
+Axiom 
+
+
+Base 
+
+
+Bisector 
+
+
+Centre of inversion 
+Centre of perspective 
+Centre of similitude 
+Centre of similarity 
+Centroid ۱ 
+
+Chord 
+
+
+— 98 — 
+
+
+ia: عم‎ 
+
+
+GEOMETRY 
+
+
+Chord of contact 
+Circle of inversion 
+Circular cone 
+Circumference 
+Circum-centre 
+Circum-radius 
+Circumscribed circl 2 
+Coaxal circles 
+Coincidence 
+
+
+Collinear 
+
+
+Complete perspective 
+
+
+Complementary 
+Concentric 
+Concurrence 
+Concyclic 
+Consequent 
+Construction 
+Converse 
+Coordinate 
+Coplaner 
+Corollary 
+Corresponding 
+Cross-ratio 
+Cube 
+
+
+e‏ امندسة 
+ور القاس 
+2515 التعا اکس 
+مخروط دائرى 
+حرط 
+
+
+عرکز الدائرة ا لحارجة 
+نصف قطر الدائرة الخارجة 
+الدائرة الخارجة 
+
+الدوائر المتحدة ا حوریة 
+انطباق 
+
+على استقامة واحدة 
+
+المنظور التام 
+
+
+متممة 
+
+ذات مرکزواحد 
+
+التلاق فى نقطة 
+
+شكل يمكن et‏ داخل دائرة 
+الثالى 
+
+عا 
+
+
+Ld 
+
+
+عکس 
+duel‏ 
+
+
+فى مستو واحد 
+
+
+مناظر 
+
+
+النسبة التبادلیة 
+
+
+* 
+
+
+GEOMETRY 
+Curve منحن‎ 
+Curved surface سطح منحن‎ 
+Cylinder اسطوانة‎ 
+D 
+Data فرض‎ 
+Decagon P 
+Diagonal قطر الضلع‎ 
+Diagonal point تانوی‎ ol b 
+Diameter قطر دائرة‎ 
+Dihedral angle زاویة زوجية‎ 
+Dodecagon fl te ذو الائنی‎ 
+Dodecahedron سطحا‎ pte ذو الائنی‎ 
+Duality ' الاثنينية‎ 
+1 E 
+Edges , حروف‎ 
+Equiangular متساوی الزوایا‎ 
+Equidistant ola! متساوى‎ 
+Equilateral ee متساوى‎ 
+Escribed circle (ex-cirele من ا خا رج‎ pu LAM الدائرة‎ 
+Ex-centre مرکز الدائرة الماسة من الخارج‎ ۱ 
+Ex-radius نصف قطر الدائرة الماسة من الخارج‎ 
+Exterior خارجة‎ 
+Extremes الطرفان‎ 
+F 1 
+Faces أوجه‎ 
+
+
+۱ Feet of altitudes 
+
+
+GEOMETRY 
+
+
+عل الهندسة 
+
+
+Figures in perspective 
+
+
+Frustum of pyramid 
+
+
+Gauche polygon 
+
+
+General enunciation 
+
+
+Harmonic conjugates 
+Harmonic mean 
+Harmonic pencil 
+Harmonic range 
+Harmonic section 
+Heptagon 
+
+Hexagon 
+Hexahedron 
+Hypotenuse 
+Hypothesis 
+
+
+Icosahedron 
+
+Identically equal 
+In-centre 
+
+Included 
+
+Infinity 
+
+In-radius 
+
+Inscribed circle (n-circle) 
+Intercepts 
+
+
+Interior 
+
+
+أشكال منظوریة 
+ہرم ناقص 
+
+
+منطوق عام 
+مترافقتان متوافقتان 
+الوسط التوافق 
+الحزمة الثوافقیة 
+صف وافق 
+
+القيمة التوافقية 
+c‏ 
+
+الس 
+
+ذو الستةالسطوح 
+وتر idil‏ 
+
+
+الفرض 
+
+
+ذو العشرين سطحا 
+منساو من جميع الوجوه 
+مرکز الدائرة الداخلة 
+خصور 
+
+اللانباية 
+
+نصف قطر الدائرة الداخلة 
+الدائرة الداخلة 
+
+الأجزاء m‏ ر 5 
+
+
+داخلة 
+
+
+GEOMETRY 
+
+
+Inverse 
+Inversion 
+
+
+Isosceles 
+
+
+Lateral surface 
+Lemma 
+Limiting point 
+Line 
+
+Line at infinity 
+Locus 
+
+
+Lune 
+
+
+Maximum 
+
+Mean proportiongl 
+Means 
+
+Medial traingle 
+Medians 
+
+Meet 
+
+Mid-point 
+
+
+Minimum 
+
+
+Nine points circle 
+
+
+Nine-points centre 
+
+
+Oblique 
+Obtuse 
+
+
+علم امندسة 
+
+
+عکس 
+ar)‏ 
+
+
+منساوى الساقین 
+
+
+السطح اہی 
+تہیدیة 
+نقطة محددة 
+
+
+خط 
+
+ee‏ فى اللانپایة 
+الحل المندسى 
+الشقة الكرو'ية 
+
+
+اللباية الكبرى 
+الوسط التناسب ` 
+أوساط 
+الثلك التوسط 
+المستقمات المتوسطة للمثاث 
+E‏ 
+النهاية الصفری 
+iii‏ " 
+دائرة e Lai‏ 
+
+
+مركز دائرة اللقط النسع 
+مائل 
+
+
+منفرجة 
+
+
+GEOMETRY Ladi je 
+
+
+Octagon 
+Octahedron 
+Opposite 
+Ordinate 
+Ortho-centre 
+Orthognal circles 
+
+
+Orthognal projection 
+
+
+Parallel ' 
+Parallelopiped 
+Parallelogram 
+Particular enunciation 
+Pedal triangle 
+Pencil 
+Pentagon 
+Perpendicular 
+Plane 
+
+Plate figure 
+Point at infinity 
+Point of contact 
+Polar 
+
+Polar distance 
+Polar planes 
+Pole 
+
+Polygon 
+
+
+— 28 — 
+
+
+مثمن 
+ذو Sule‏ النطوح 
+الاحدائی الرأمى 
+مالتق الارتفاءات 
+الدواٹر المتعامدة 
+
+الاسقاط العمودى 
+
+
+مواز 
+
+متوازی اسطوح 
+متوازی‌الاضلاع 
+التطوق الخاص 
+مثاث الواقع 
+حزمة 
+
+عمود 
+
+
+ل المندسة GEOMETRY‏ 
+
+
+Polyhedral angle الزاوية المجسمة‎ 
+Polyhedron کثیر السطوح‎ 
+Prism منشور‎ 
+Problem ile 
+Projection مسقط‎ 
+Proof برهان‎ 
+Proportion تناسب‎ 
+Proportional متناسب‎ 
+Pyramid هرم‎ 
+0 ; 
+Quadrangle ذو الاربعة الرؤوس‎ 
+Quadrant PP دع‎ 
+Quadrilateral T2» شكل‎ 
+Quindecagon i, NEN LES 
+R XE 
+
+Radical axis Tm ا حور‎ 
+Radical planes الستو بات الأساسية‎ 
+Radical centre الرکز الأساسی‎ 
+Radius | نصف القطرِ‎ 
+Radius of inversion TK نصف قطر التعا‎ 
+Ratio نسبة‎ 
+Rectangle مستطیل‎ 
+Rectilineal e g- 
+Reductio ad absurdum بقة التفنید‎ 
+
+Regular polygon التظم‎ eu كثير‎ 
+
+
+— 99 — 
+
+
+GEOMETRY 
+Regular polyhedron 
+Rhumbus 
+Right 
+Right prism 
+
+
+Right section 
+
+
+Secant 
+Section of plane 
+Sector 
+
+
+Segment 
+
+
+على Lull‏ 
+كثيد السلوح اللتظم 
+
+
+معين 
+
+ام 
+
+Ab منشور‎ 
+
+القطع أو القطاع العمودى 
+
+
+Self-conjugate triangle (or self-polar triangle) 
+
+
+Semi-circle 
+Semi-perimetet 
+Sense.of a line 
+Similar figures 
+Similitude 
+
+Solid 
+
+Solid of revolution 
+Sphere 
+
+Spherical distance 
+Spherical polyhedron 
+Straight 
+Subtended angle 
+
+
+Superposition 
+
+
+الیل ا ترافق الذانی 
+لصف »$51 
+
+نصف ا حیط 
+
+نجام الستقم 
+
+أشكال متشابہة 
+
+الحا كاة 
+
+فراى - جنم 
+
+
+جم متولد بالدوران 
+المسافة انکر à‏ 
+
+
+كثير الأضلاع الكروى 
+زاوية القوس 
+
+
+GEOMETRY غلم الهندسة‎ ' 
+Supplementary مکل‎ 
+Surface سطح‎ 
+Symmetrically equal JU متساویة‎ 
+T 
+Tangent ماس‎ 
+Tetrahedral angle زاویة رباعية‎ 
+Tetrahedron هرم ذوأربعة سطوح‎ 
+Theorem نظریة‎ 
+Third proportional الثالث التناسب‎ 
+Transversal vg قاطع‎ 
+Trapezium شبه المنحرف.‎ 
+Triangle مثاث‎ 
+Trihedral angle NW زاویة مجسمة‎ 
+
+۷ ۶ 
+Vertex ۱ راس‎ 
+Vertically opposite Tt متقابلة الر‎ 
+Volume et 
+Ww 
+
+
+Whole surface 
+
+
+کم بی 
+
+
+—81— 
+
+
+سط حكلى 
+
+
+TRIGONOMETRY 
+
+
+TRIGONOMETRY 
+
+
+A 
+Angle of depression 
+
+
+Angle of elevation 
+
+
+Antilogarithms , 
+Base 
+
+
+Centesimal method 
+Chain 
+
+Characteristic 
+
+Circular measure 
+Common logarithms 
+Complementary angles 
+Cosecant (cosec) 
+Cosine (cos) 
+
+
+Cotangent (cot) 
+Degree 
+
+Grade 
+Hypotenuse 
+
+
+Logarithms 
+Logarithmic tables 
+
+
+— 323 — 
+
+
+-abeli حساب‎ 
+
+
+زاوية AN‏ 
+زاوية الارتفاع 
+الأعداد المقابلة EM‏ يثيات 
+
+
+أساس لوغار £ - القاعدة 
+
+
+PET” 
+الجازير‎ 
+
+العدد Jil‏ 
+التقدہر الدائرى 
+اللوغار Ole‏ العادية 
+الزوایا المتتامة 
+
+قاطع القام )8( 
+جيب القام (جتا) 
+ظل القام (tb)‏ 
+
+
+اادرجة الستينية 
+الدرجة المثوية 
+
+
+ور 
+
+
+ole je) 
+جداول اللوغار یات‎ 
+
+
+TRIGONOMETRY Ste) ساب‎ 
+M 
+Mantissa جزہ عشری‎ 
+Minute دقيقة‎ 
+P 
+Perpendicular عمود‎ 
+۹ 
+Quadrant ربع ا حرط‎ 
+R 
+Radian الزاوية النصف القطرية‎ 
+Ranging rod (or pole) vel 
+Rectangular measures التقدیر بواسطة الزوایا القائمة‎ 
+8 
+Secant (sex) (8) قاطع‎ 
+Second ot 
+Sexagesimal method الطريقة الستینیة‎ 
+Sextant انت‎ 
+Sine (szz) ) جيب :(جا‎ 
+نے‎ T 
+Tangent (tan) (ib) ظل‎ 
+Theodolite تیودولیت‎ 
+Trigonometrical ratios النسب الثلئیة‎ 
+Trigonometrical table 2331 جدول النسب‎ 
+E EN 
+— 88 — (3) 
+
+
+ib, Al القطاعات‎ 
+
+
+GHOMETRICAL CONICS 
+
+
+Geometrical Conies ib, القطاعات ا خر‎ 
+
+
+A 
+
+
+Abscissa 
+Anharmonic ratio 
+Asymptote 
+Auxiliary circle 
+Auxiliary: conic 
+Axis 
+0 
+Central conics 
+
+
+Confocal conics 
+
+
+Conic 
+
+Conical projection 
+Conic sextion 
+Conjugate axis 
+Conjugate Diameters 
+Conjugate hyperbola 
+Corresponding points 
+
+
+Curvature 
+
+
+Director circle 
+
+
+Directrix 
+
+
+1 E 
+Eccentric 
+
+
+EET 
+TEN 
+Qu خط‎ 
+الدائرة المساعدة‎ 
+الساعد‎ by al 
+حور‎ 
+
+
+منحنيات مخروطية ذات مرا کز 
+منحنيات مخروطية متحدة البؤرة 
+منحن مخروط 
+
+dep مسقط‎ 
+
+de» قطاع‎ 
+
+حور مزاوج 
+
+أقطار متزاوجة 
+
+da‏ زائد مزاوج 
+
+نقط متناظرة 
+
+tal 
+
+
+3715 الاستدلال 
+الدلیل 
+
+
+دائرة الاختلاف CS‏ 
+
+
+c‏ 84 سے 
+
+
+GEOMETRICAL CONICS ٠ aby A القطاعات‎ 
+
+
+Eccentricity «5$ الاختلاف ا مر‎ 
+Ellipse yal فطع‎ 
+F 
+Focus بؤرة‎ 
+H 
+Hyperbola زائد‎ ee 
+0 1 E 
+Infinite distance e بعد لا‎ 
+Involution تضامن‎ 
+L 
+Latus rectum ۱ الوتر البؤرى العمودى‎ 
+۱ M ۱ 
+Major axis کبر‎ ٦ ا حور الا‎ 
+Manor axis الحو 2 الأصغر‎ 
+N. 
+Normal مود‎ 
+0 ^ 
+Ordinate cb احدائی‎ 
+Orthogonal projection wl مسقط را‎ 
+P 
+Parabola مکافیء‎ e 
+Pencil حزمة‎ 
+Plane of projection مستوى المسقط‎ 
+Polar of a point الخط القطى لنقطة‎ 
+Polar reciprocal القطى‎ m 
+Pole of a line قطب الخط‎ 
+Projection سقط‎ 
+
+
+GEOMETRICAL CONICS iby Al القطاعات‎ 
+
+
+R 
+Range صن‎ 
+Ray eu 
+Reciprocal projection المکی‎ bill 
+Rectangular hyperbola e قطع زائد‎ 
+8 : 
+Segment قطعة‎ 
+Semi-major axis prx نصف ا حور‎ 
+Semi-manor axis تصف الحو 2 الأصغر‎ 
+Sub-normal ; S العمود‎ cA 
+Sub-tangent ۱ نحت الاس‎ 
+i T 
+Transverse axis حو ر.قاطع‎ 
+
+
+— 86 — 
+
+
+PROPERIIES OF MATTER خواص المادة‎ 
+
+
+Properties of Matter خواص المادة‎ 
+
+
+A 
+Absolute unit وحدة مطلقة‎ 
+Absolute weight مطلق‎ 0» 
+Adhesion ۰ التصاق‎ 
+Aggregation of particle اماع الجسيات‎ 
+Air pump مفرغة اطواء‎ 
+Allotropic منشكل‎ 
+Angle of contact زاوية القاس‎ 
+Apparatus à جھاز‎ 
+Apparent motion & الظاهر‎ OH 
+Archimedes law يدس‎ sl قانون‎ 
+Area مساحة‎ 
+Atom ذرة‎ 
+Atomic hypothesis : فرض ذری‎ 
+Atmospheric pressure . الضغط الجوى‎ 
+Attraction ١ جلي‎ 
+Available energy طافة نافعة‎ 
+B 
+Balance میزان‎ 
+Barometer مقياس الضغط الجوى - بارومتر‎ 
+Belljar اقوس‎ 
+Bending moment عزم الاشاء‎ 
+Bladder مثانة‎ 
+
+
+سے 87 ہم 
+
+
+PROPERTIES UF MATTER خواص المادة‎ 
+
+
+Bulge eel - e) 
+Bulk ; . جرم‎ 
+Bulk elasticity eH مرونة‎ 
+Burette سا حة‎ 
+A 0 
+Capacity سعة‎ 
+Capillarity "E 4 شعر‎ 
+Cathetometer متر‎ Qu. . 
+Celestial sphere ة السموية‎ T 
+
+
+Centimetre-gram-second-system (C. G. S) 
+قاعدة الوحدات الفرنسية (س > ث)‎ 
+
+
+Circular motion دائرية‎ S 
+Cistern : وعاء - حوض - طست‎ 
+Coefficient of limiting friction pill معامل الاحتكاك‎ 
+Coefficient of restitution معامل الارتداد‎ 
+Cohesion ۱ SLE 
+Cohesive force eL Uh قوة‎ 
+Compressible قابل الانضغاط‎ 
+Conical pendulum بندول خروطی‎ 
+Conservation of energy عدم فناء الطاقة‎ 
+
+: 5 A 
+Deflection . . P 
+Densimeter BUSI مقیاس‎ 
+Density 20 Xe 
+Derived unit وحدة مشيقة‎ 
+
+
+— 88 ب 
+
+
+PROPERTIES OF MATTER خواص المادة‎ 
+
+
+Diagonal scale قياس قطرى‎ 
+Dialysis عثانى- شرب‎ go 
+Diffusion انتشار‎ 
+Dimension as 
+Dimensional equations معادلات بعدية‎ 
+Dissipation of energy شنت الطاقة‎ 
+Divisibility ٠ قابلية التقسے‎ 
+Downard pressure ۰ Jai ضغط الى‎ 
+Dynameter للمنظار المقرب‎ Á دینامتر - مقياس قوة‎ 
+E 
+Effusion اشکاب‎ 
+Elasticity - عرونة‎ 
+Electron theory نظر & الکپر بالیات‎ 
+Exhaust أفرغ‎ - axi 
+Experiment no A بجر‎ 
+Extensibility قايلية القدد‎ 
+External force . قوة خارجية‎ 
+F . 
+Film ECCE 
+Flask قبابة‎ 
+Floating bodies EE T 
+Fluid e 
+Fluid friction eu احتكاك‎ 
+
+
+Foot-pound-second-system (/*./’.S.) 
+( ث‎ d) $e الطریقة‎ 
+
+
+— 89 — 
+
+
+PROPERTIES OF MATTER 
+
+
+Force-pump 
+Friction 
+
+
+Fundamental units 
+
+
+Gas 
+
+Graduated cylinder 
+Granular hypothesis 
+Gravitational units 
+
+
+Gravity 
+
+
+Hodograph 
+
+
+Hydrometer 
+
+
+Immersion 
+Impenetrability 
+Incompressibility 
+Indestructibility 
+Inertia 
+
+Internal force 
+Isochronous motions 
+
+
+Isotonic 
+
+
+Kepler's law 
+
+
+Kinetic theory 
+
+
+اسطوانة مدرجة 
+الفرض الحببی 
+وحدات الثاقل 
+JS‏ 
+
+
+هودوجراف 
+ایدرومتر - مقياس الکثافة 
+
+
+نمس 
+
+عدم قبول stall‏ 
+عدم القابلية الضغط 
+عدم القابلية للفنا* , 
+القصور الذاتی 
+
+قوة داخلية 
+
+حركات مدتهاواحدة 
+
+
+متحد النوع 
+
+
+قانون «کبلار» 
+نظریة الحركة 
+
+
+PROPERTIES OF MATTER 
+: L 
+Law of inverse squares 
+Length 
+Lever 
+Limiting friction 
+Linear measurements 
+Liquefaction 
+Liquid displaced 
+Liquid jet 
+Liquid skin 
+: M 
+Manometer 
+Mass 
+Measuring disc 
+Mechanical equivalent 
+Medium 
+Membrane 
+Metre-rule 
+Mobility 
+Modulus 
+Modulus of rigidity 
+Molecule 
+Mutual attraction 
+N 
+Neutral 
+
+
+Neutral axis 
+
+
+خواص الادة 
+
+
+قانون التریع المکسی 
+عاول 
+
+رافعة 
+
+e احتكاك‎ 
+
+مقاييس طولية 
+
+اسالة 
+
+ple‏ مزاح 
+
+نافورة السائل 
+
+غشاء سای - ريم السائل 
+
+
+وا de‏ اق 
+"a‏ 
+
+عجلة القياس 
+
+«ai‏ المیکانیکی 
+وسط 
+
+غشاء 
+
+مسطرة متر & 
+
+قابلية ا رکا 
+
+معامل 
+
+معامل الصلابة 
+
+جزیء 
+
+تجاذب 
+
+خامد - خامل - متعادل 
+حور الخود أو التعادل 
+
+
+PROPERTIES OF MATTER 
+
+
+Neutral surface 
+Nozzle 
+
+
+Numerical value 
+
+
+Open air manometer 
+Orifice ` 
+
+
+Oscillation 
+
+
+سطح التعادل 
+be‏ 
+
+
+ied‏ عددیة 
+
+
+مانومتر المواء الخالص 
+ذوهة - ind‏ 
+ذبذبة 
+7 
+
+
+Parallélogram of vectors īp- ASI متوازى أضلاع‎ 
+
+
+Particle 
+Pendulum 
+Perpetual motion 
+Phenomena 
+Pinch-cock 
+Pipette 
+
+Piston 
+
+Pitch of screw 
+Planimeter 
+
+Plate 
+
+Plumb-line 
+Pointer of balance 
+Porosity 
+
+Porous 
+
+Pressure guage 
+Protractor 
+
+
+Pulley-wheel 
+
+
+نقطة مادیة 
+dix‏ 
+حركة ido‏ 
+ظاهرات 
+ماسك 
+
+
+— į س‎ 
+
+
+PROPERTTES OF MATTER 
+
+
+soll vrl 
+
+
+Ratchet 
+
+
+Ratio of deflection 
+
+
+Rectilinear figure 
+
+
+Repulsion 
+Rider 
+Rigidity 
+Rubber 
+
+
+Saturated solution 
+
+
+Scent 
+Sectional area 
+Sensitiveness 
+
+
+Sidereal year 
+
+
+R 
+
+سن لضبط دولاب 
+نسبة SLAY‏ 
+شکل a‏ الاضلاع 
+ju‏ 
+
+Jë - Je 
+صلابة‎ 
+مُطاط - صمغ مرن‎ - 
+
+
+ول مع 
+D‏ 
+مساحة القطم 
+حساسة 
+
+
+Simple harmonic motion (S. 77. M.) 
+
+
+Slide-calipers 
+Solar day 
+Solid 
+Solidification 
+Soluble 
+Solution 
+Specific gravity 
+Spheroid 
+
+
+Spherometer 
+
+
+حركة توافقیة بسيطة (ح . ت . ب ) 
+
+
+۳ 
+
+
+شه الكرة 
+
+
+aT‏ قياس قطر أككرة 
+
+
+PROPERTIES OF MATTER 
+
+
+1 
+
+
+خواص المادة 
+
+
+Spike 
+
+Spiral 
+
+Spirit level 
+Spring. i 
+Stable 
+Stability 
+Standard unit 
+Statical friction 
+Strain 
+
+Strained wire 
+Stress 
+
+Stroke 
+
+Stud -— 
+Suction pump 
+Swing of pendulum 
+Syphon ۔‎ 
+Syringe 
+
+
+Telescope 
+
+Thread 
+
+Thrust 
+
+Torricellian vacuum 
+Torsion balance 
+Torsion of wire 
+
+
+Torsion pendulum 
+
+
+مسمار 
+
+محوى - لولى, 
+
+A alll ميزان‎ 
+
+نابض 
+
+Ny 
+
+ET) 
+
+وحدة أساسية 
+Je SS‏ السکون 
+اجهاد 
+
+سك مشدود أو متوتر 
+lest‏ ۱ 
+ido‏ 
+
+مسمار برأ س a‏ 
+مضخة ماصة 
+حركة البندول 
+ممص 
+
+
+5 
+
+
+حمنة 
+
+
+PROPERTIES OF MATTER 
+
+
+Transpiration 
+
+
+Twists of wire 
+
+
+Uniform motion 
+Uniform velocity - 
+Unit 
+
+Unit of force 
+
+Unit of length 
+Unit of mass 
+
+Unit of time 
+Universal gravitation 
+Unstable 
+
+Upthrust 
+
+U-tube 
+
+
+Vacuum 
+
+Value 
+
+Vapour 
+
+Vapour pressure 
+Velocity 
+
+Vernier 
+Viscosity 
+Volume 
+Volumenometer 
+
+
+Vortex ring 
+
+
+حار 
+ضغط يخارى 
+
+
+« ورنية » 
+ازوجة 
+M‏ 
+
+مقیاس الا جام 
+حلقة الدوامة . 
+
+
+PROPERTIES OF MATTER المادة‎ ete. 
+
+
+Vortex theory of matter ذظر & الدوامة للمادة‎ 
+Ww s H 
+
+Weight dcos 
+
+Woulff's bottle ٠< قارورة الف‎ 
+Y 
+
+
+Young's modulus of elasticity ial » معامل « ينج‎ 
+
+
+ez 3: 
+ہے‎ T H~ 
+x e 
+
+
+DYNAMICS & STATICS تائیر القوى ف المادة‎ d 
+
+
+DYNAMICS & STATICS 
+
+
+; عل تأثير القوى فى المادة 
+A‏ 
+عجلة Acceleration ١‏ 
+فعل . ; ` Action‏ 
+سعة الذہذیة Amplitude of vibration ٠‏ 
+سرعة زاو Angular velocity i‏ 
+زاو یة Angle of friction SKY‏ 
+ذراعا الرافعة ` Arms of lever‏ 
+جذب Attraction‏ 
+السرعة الماوسطة Average velocity ٠‏ 
+l B‏ 
+Balance MET‏ 
+قضیب Bar t‏ 
+Beam - e‏ 
+روا افع Bent levers M‏ 
+' 0 
+Calculus (differential & integral)  لضافلاو p‏ 
+مرکز Centre of gravity del‏ 
+مرکز Centre of inetria I, pail‏ 
+مرکز التذبذنب Centre of oscillation‏ 
+مرکز التعلیق Centre of suspension‏ 
+القوة 5$ à‏ الطاردة Centrifugal force‏ 
+القوة Centripetal force PESE X‏ 
+
+
+DYNAMICS ع‎ STATICS التوی ف المادة‎ vt de 
+
+
+Centroid السطح‎ Je us 
+
+
+Coeft. of friction IKNI معامل‎ 
+Cómmensurable forces قوى مکی قیاسہا‎ 
+Components مرکات‎ 
+Composition of forces القوى‎ SS 
+Conservation of energy عدم فناء الطاقة‎ 
+Constrained body جم مقيد المركة‎ 
+Couple اج‎ FEY} 
+Crane رافعة‎ aT 
+Crow bar ace 
+D 
+Differential pulleys فرق‎ GU. - التفاضل‎ cu 
+Differential screw لولب التفاضل‎ 
+Direct T 
+Direction RS 
+Disc قرص‎ 
+Displacement ازاحة‎ 
+Distance مسافة‎ 
+Double lever رافعة مزدوجة‎ 
+Double weighing الوزن المزدوج‎ 
+Dyne ۱ «ola» 
+E 
+Effort جھد‎ 
+Energy Sb 
+Equal forces قوی متساو بة‎ 
+
+
+DYNAMICS & STATICS 
+
+
+Equilibrant 
+Equilibrium 
+Equivalent 
+
+
+Falling bodies 
+False balance 
+Force 
+
+Friction 
+Funicular polygon 
+
+
+Fulcrum 
+
+
+0 
+
+
+E‏ تأثير القوى فى المادة 
+موازن 
+
+
+توازن 
+
+
+مکافی: 
+
+
+أجسام ساقطة 
+
+ميزان غير مضبوط 
+
+قوة 
+
+احتكاك 
+
+المضلم الخبطى أو الحبلى 
+
+
+نقطة الارنکاز 
+
+
+Graphical representation of velocities 
+
+
+Graphical solution 
+
+
+Hodograph 
+Homogeneous body 
+
+
+Horse power 
+
+
+Impact 
+Impulse 
+Inclined plane 
+In succession 
+Integral 
+
+
+Inertia 
+
+
+قثیل السرع بالرسم Jl‏ 
+T‏ 
+
+
+هودحراف 
+جنم متجاس 
+قوة حصان 
+
+
+DYNAMICS & STATICS تاثير القوى فى المادة‎ d 
+
+
+J 
+Jib of crane ذراع الملفاف‎ 
+K 
+Keel حية‎ 
+Kinetics ع تأثير القوى فى الأجسام الصلبة‎ 
+Kinetic energy oh طاقة‎ 
+Kinetic friction oh احتکاك‎ 
+ى1‎ 
+Lamina صفیحة‎ 
+Lemma RW; 
+Lever mp 
+Like forces قو ی متحدة الالجاء‎ 
+; m f 
+Machine اله‎ 
+Magnitude مقدار‎ 
+Mass کتلة‎ 
+Mechanical advantage الغائدة الآلية‎ 
+Moment of force عزم القوة‎ 
+Moment of inertia عزم القصور‎ 
+Momentum التحرك‎ if 
+Motion under gravity حركة التثاقل‎ 
+N 
+Neutral equilibrium مستمر‎ obl 
+P ; 
+. Parallelogram of forces متوازى أضلاع القوى‎ 
+Particle نقطة مادية - جم‎ 
+
+
+DYNAMICS & STATICS 
+
+
+Pincers 
+
+Pitch of screw 
+Polygon of forces 
+Point of application of forces 
+Poker 
+
+Pondal 
+
+Potential energy 
+Power 
+
+Protractor 
+
+Pump 
+
+Pulley 
+
+
+Projectiles 
+
+
+Radius of gyration 
+Range 
+
+Rate 
+
+Reaction 
+
+Relative velocity 
+Repulse 
+Resistance 
+Resolution of forces 
+Resultant 
+Retardation 
+
+Rigid body 
+
+Ring 
+
+
+علم تاثير التوى فى الادة 
+ld.‏ 
+PESO‏ 
+T fend‏ 
+
+تقطة تأثير القوى 
+
+UI Jie 
+« بندال‎ « 
+USGL 
+قدرة‎ 
+
+
+DYNAMICS & STATICS 
+
+
+wh Jo‏ القوى فى المأدة 
+
+
+Screw ١ M 
+Scale (diagonal) مقیاس فی‎ 
+Scale-pan : كفة ميزان‎ 
+Sensitive balance ميزان حساس‎ 
+Single pulley ة فردبة‎ 3 
+Space مسافة‎ 
+Speed سرعة‎ 
+Stable equilibrium اتزان ثابت‎ 
+Statics توازن القوی‎ 
+
+Statical friction احتكاك الثبات‎ 
+Steel yard . قبان‎ 
+
+T 
+
+Tension وتر‎ 
+Time زمن‎ 
+Time of vibration of pendulum البندول‎ 45,5 224 
+Thread of screw شر بط اللولب‎ 
+Thrust (up and down) (Je الى أعلى والى‎ ( d 
+Tongs ملقط أو ماسك‎ 
+Trajectory خط سير المقذوفات‎ 
+Triangle of forces مثلث القوی‎ 
+
+
+Transmissibility of forces 
+
+
+Unlike forces 
+
+
+Unstable equilibrium 
+
+
+Uniform motion 
+
+
+قابلیة تقل القوى 
+
+
+القوى التواز & الختلفة AAI‏ 
+
+
+obl‏ غير ثابت 
+
+
+Sp‏ منتظية 
+
+
+DYNAMICS & STATICS HUI القوى فى‎ ak le 
+
+
+Variable velocity 
+Velocity 
+
+
+Virtual work 
+
+
+Wedge 
+
+Weight 
+
+Wheel and axle 
+Wheel-barrow 
+Winch 
+
+Work 
+
+
+۷ 
+
+
+— b9 — 
+
+
+عجلة ید 
+WT‏ رافغة « ونش » 
+of‏ 
+
+
+HYDROSTATICS توازن السوائل‎ e 
+
+
+HYDROSTATICS وازن السوائل‎ b 
+
+
+EY 
+Absolute temperature درجة الحرارة المطلقة‎ 
+Air conductor dl موصل هوا‎ 
+Air chamber d» مستودع‎ 
+Air pump Hl bl مفرغة‎ 
+Aneroid پارومتر معدنی‎ 
+Atmospheric pressure الضغط ال وی‎ 
+
+۱ B 
+Balloon ١ منطاد‎ 
+23۳0٥٥٥۶ مقياس الضغط ا وی (بارومتر)‎ 
+Buoyancy yh 
+
+0 
+شعریة Capillarity‏ 
+مركن الضغط Centre of pressure‏ 
+البارومتر ذو الطست Cistern barometer‏ 
+ناقوس الغواص Collar‏ 
+الابدرومتر المادی Common hydrometer‏ 
+مضخة عادیة Common pump‏ 
+قابلیة السوائل للضغط Compressibility of liquids‏ 
+Concavity ES‏ 
+مكثف Condenser‏ 
+مضخة هو ائية مكثفة Condensing air-pump‏ 
+
+
+س 64 سے 
+
+
+HYDROSTATICS توازك السوائل‎ de 
+
+
+D 
+Density . كثافة‎ 
+Displacement اراحة‎ 
+Diving-bell الناقوس الغواص‎ 
+Double-barrelled air-pump — مفرغة ا حواء ذات القصبتبن‎ 
+E 
+Effective surface سطح فعال‎ 
+Elasticity dy > 
+Embankment . جسر‎ 
+F سے‎ 
+Fire engine اله المريق‎ 
+Fire pump مضخة ا حریق‎ 
+Flotation "m^ 
+Floating bodies l أجسام طافية‎ 
+Fluid ; eu 
+Forcing pump مضخة كاسة‎ 
+6 
+Gas غاز‎ 
+Gauge T 
+Graduation eos 
+H 
+Homogeneous atmosphere جو متحانس‎ 
+Homogeneous hody ` جم متجانس‎ 
+Horizontal plane 3l مستو‎ 
+Hydraulic lift il asl, 
+
+
+— 55 — 
+
+
+HYDROSTATICS 
+
+
+Hydrometer 
+
+Hydrometer balance 
+Hydrostatic balance 
+Hydrostatic bellows 
+
+
+Hydrostatic paradox 
+
+
+Immersion 
+Indicator 
+Incompressible 
+Instability 
+
+
+Intensity of gravity 
+
+
+Leakage 
+Level 
+Lift 
+Liquid 
+
+
+Mixture 
+
+
+ONF de‏ السوائل 
+
+
+مقياس الثقل النوعی ( ایدروەتر) 
+
+
+M 
+
+
+میزان ایدرومتری 
+میزان Gh‏ 
+منفاخ NN‏ 
+اللعبة المائية 
+
+
+Manometer (Mercury gauge) مقياس الزبق‎ - jugs 
+
+
+Metacentre 
+
+
+Mixture 
+
+
+Paraboloid 
+Perfect fluid 
+Perfect gas 
+
+
+— 86 — 
+
+
+« میٹاسنٹر » 
+
+
+مخاوط 
+
+
+بحم فطع مکافی: 
+تام e‏ 
+
+
+غاز ام 
+
+
+HYDROSTATICS 
+
+
+Plane of floatation 
+Plasticity 
+Plunger 
+
+
+Press 
+
+
+de‏ توازٹ السوائل 
+مستوى الظفو 
+قابلية Js‏ 
+مکیں 
+
+
+Pressure at a point of a fluid eu ضغط عند احدى نقط‎ 
+
+
+R 
+
+
+Rate of exhausion of air 
+Receiver 
+
+Relative density 
+Relative weight 
+Resultant thrusts 
+Rigidity 
+
+
+Safety value 
+
+
+Sectional area 
+
+
+Single barrelled air-pump مفرغة 1,41« ذات القصبةالواحدة‎ 
+
+
+Siphon 
+
+Siphon barometer 
+
+Specific gravity 
+
+Specific gravity bottle 
+
+Specific weight 
+
+Stability 
+
+Stability of equilibrium 
+Standard atmospheric pressure 
+Suction pump 
+
+
+—D— 
+
+
+T 
+بارومتر ذو المص‎ 
+نوعى‎ je 
+
+قنينة الثقل النوعى 
+وزن وى 
+
+ثبات 
+
+ثبات التوازن 
+
+معدل الضغط الجوى 
+
+
+Buze‏ ماصة 
+
+
+HYDROSTATICS توازن السوائل‎ de 
+
+
+Surfaces of equal pressure سطوح متساوية الضغط‎ 
+
+
+Syringe حقلة‎ 
+T 
+
+Tensile strength قوة الشد‎ 
+
+Transmission of fluid pressure eu اتقال ضغط‎ 
+v 
+
+Vacuum 1 8 
+
+Valve ۱ ; صام‎ 
+
+Vertical thrust wh e 
+
+Viscosity ازوحة‎ 
+
+Viscous fluid ce eu 
+
+
+موه Qr‏ 
+و 
+
+
+HEAT 
+
+
+الرارة 
+
+
+HEAT المرارة‎ 
+
+A 
+Absolute zero درجة الصفر المطلق‎ 
+Absorption امتصاص - تشرب‎ 
+Adiabatic elasticity US) الرونة‎ 
+Aggregation المادة‎ c 
+Alcoholic d» 
+Alloy سبيكة‎ - Gaur LIF 
+Apparent ظاهری‎ 
+Aqueous E 
+Atomic heat ا رارۃ الذرية‎ 
+Available energy طاقة مطلقة‎ 
+Axes mc 
+
+B 
+Balance wheels عجلات الاتزان‎ 
+Barometer بارومتر » مقياس الضغط الجوى‎ « 
+Boiling point درجة الغلیان‎ 
+Bolometer ولومتر » - مقياس النشعم‎ « 
+Boyl’s law » قانون »2 یل‎ 
+Breezes el 
+
+0 
+Calibration شم‎ 
+Calorie سعر‎ 
+Calorimeter مسعر‎ 
+
+
+— 59 — 
+
+
+HEAT 
+
+
+Calorimetry 
+Capacity 
+Centigrade scale 
+Charles law 
+Coefficient 
+Combustion 
+Compression 
+Condensation 
+Conduction 
+Conductivity 
+Convection 
+Cooling 
+
+
+Critical point 
+
+
+Density 
+
+Dew point 
+Diathermancy 
+Differential 
+Diffusion 
+_Dissipation 
+
+
+Distillation 
+
+
+Ebullition 
+Efficiency 
+Elasticity 
+
+
+— 60 — 
+
+
+a 
+
+وصیل 
+
+قوة التوصيل 
+النسخینبالاتقال 
+التبريد 
+
+النقطة الحرجة 
+
+
+BET 
+نقطة التندى‎ 
+اختراق الحرارة‎ 
+
+
+HEAT 
+Emissive power 
+Energy 
+Ether 
+Evaporation 
+Exchange 
+
+
+Expansion 
+
+
+Fahrenheit scale 
+' Fixed points 
+Freezing apparatus 
+
+
+Fusion 
+
+
+Gas 
+Graduation 
+
+
+Graph 
+
+
+Heat engine 
+Humidity 
+
+Hygrometer 
+Hygrometry 
+Hygroscope 
+
+
+Hypsometer 
+
+
+Icé calorimeter 
+
+
+Isothermal elasticity 
+
+
+غاز 
+تدرج 
+رم T‏ 
+
+
+را 
+
+رطوية 
+
+مقیاسالرطو ( ليجرومتر) 
+قياس الرطو بة 
+
+« اجرو. ye‏ ب » 
+
+
+آلة قياس درجة الغليان 
+
+
+مسعر جليدى 
+
+
+مرونة فى درجة حرارة واحدة 
+
+
+—61— 
+
+
+HEAT المرارة‎ 
+
+
+K 
+
+Kinetic theory of heat لاحرارة‎ A & نظر‎ 
+L 
+
+Latent heat الحرارة الکامنة‎ 
+
+اسالة - التحويل الى سائل Liquefaction‏ 
+M‏ 
+
+Maximum and minimum thermometer ترمومتر الپاتن‎ 
+
+Mechanical equivalent SK المکافیء‎ 
+
+Melting point درجة الانصہار‎ 
+
+Method of mixture بقة الخلط‎ 
+
+Modulus معدل - معامل‎ 
+P 
+
+Pyrometer » بيرومتر‎ « dad MBL DI مقياس درجة‎ 
+R 
+
+Radiation c 
+
+Reflection r "e 
+
+Refraction اتکسار‎ 
+
+التحمد بعد الانصهار Regelation‏ 
+
+Relative سې‎ 
+
+قابلية الانمكاس Reversibility‏ 
+8 
+
+Saturated steam c E 
+
+Screen ستار‎ - le - حاجز‎ 
+
+Singing of liquids أزيز السوائل‎ 
+
+Solidification n: 
+
+
+— 62 — 
+
+
+HEAT 
+
+
+Specific heat 
+
+State of aggregation 
+Steam calorimeter 
+Strain 
+
+Stress 
+
+
+Sublimation 
+
+
+Temperature 
+
+Theory of exchanges 
+Thermal 
+Thermodynamic relations 
+Thermometer 
+Thermometry 
+Thermopile 
+
+Transference 
+Transmission 
+
+
+Triple point 
+
+
+۱ U 
+Unsaturated 
+۷ 
+Vapour 
+Vaporisation 
+Viscous state 
+WwW 
+
+
+Weight thermometer 
+
+
+درجة المرارة 
+"my‏ 
+
+حراری 
+
+الارتباط بين الحرارة والحركة 
+ترمومتر - مقياس درجة الحرارة 
+قياس درجة الحرارة 
+
+
+مقياس النشعع 
+
+
+حالة اللزوجة 
+
+
+الترمومتر الوزنی 
+
+
+— 63 — 
+
+
+LIGHT 2 » 
+
+
+A. 
+Absorption امتصاص‎ 
+Accommodation of the eye کف العين‎ 
+Achromatism انعدام اللون‎ 
+Achromatopsy الععى اللوق‎ 
+Aqueous humour aui السائل‎ 
+Adjustment احکام‎ — bie 
+Angle of incidence زاوية السقوط‎ 
+Angle of reflection زاوية الافکاس‎ 
+Annular حلق‎ 
+Aperture فتحة‎ 
+
+B 
+Beam ÀJ po حزمة‎ 
+Blind spot النقطة العمياء‎ 
+Bright e 
+
+0 
+Calorescence P" 
+Calorimetry قياس ا رارۃ‎ 
+Celestial سماوى‎ 
+Centre of curvature sK مركن‎ 
+Chromatics الألوان‎ a 
+Chromosphere ; جو الشمس‎ 
+Ciliary muscles gal لمضل‎ 
+
+
+— 04 — 
+
+
+LIGHT 
+
+
+Colour sensation 
+
+
+Colour vision 
+
+
+Complementary rays 
+
+
+Concave 
+
+
+Concavo-convex lens 
+
+
+Cone of light 
+
+
+Cone of partial shadow | 
+
+
+Cone of penumbra 
+
+
+j 
+
+
+Cone of total shadow 
+
+
+Cone of umbra 
+Conjugate foci 
+Convergent rays 
+Converging lens 
+Convex 
+-Convexo-concave 
+Cornea 
+
+Corona 
+Corpuscular theory 
+Critical angle 
+Cross-section 
+
+
+Crystalline lens 
+
+
+Deviation 
+Diffusion 
+Diminished 
+
+
+. Dispersion 
+
+
+نظریة الدقائق 
+Ew]‏ 
+مقطح:مستعرض 
+A‏ 
+
+
+زیخ - زوغان - انحراف 
+انتشار 
+مصغر 
+ريق 
+5 
+
+
+LIGHT 
+
+
+Dispersive power 
+Displacément 
+Distortion 
+Divergent rays 
+Diverging lens 
+Double-concave 
+Double-convex 
+
+
+Dust motes 
+
+
+Eclipse 
+
+Edge 
+
+Efficiency of a lamp 
+Electric arc 
+Electric glow lamp 
+Elimination 
+Ellipsoidal mirror 
+Emerge 
+
+Emission 
+Empirical 
+Enlarged 
+Equivalent 
+
+Erect 
+
+
+Eye-piece 
+
+
+Field glass 
+
+
+— 66 — 
+
+
+الضوء LIGHT‏ 
+Filaments bo‏ 
+غشاء Film‏ 
+مقياس الضوء المتذيذب Flicker photometer‏ 
+منشور زجاج صوائی Flint-glass prism‏ 
+ضياء افلورى Flourescence‏ 
+البعد البؤرى Focal length‏ 
+مقياس البعد البؤرى Focometer‏ 
+بؤرة Focus‏ 
+هش - Fragaile Si de^‏ 
+تردد Frequency‏ 
+
+6 
+Gas-jet غازی‎ £r 
+Grease-spot نقطة شحمية‎ 
+H 
+Halo هالة‎ 
+Heliograph هليوغراف‎ 
+Heterogeneous غیر متجانس‎ 
+Homogeneous متجانس‎ 
+I 
+Illuminating power ˆ قوة الاضاءع‎ 
+Image صورة‎ 
+Impregnated c^ 
+Impure-spectrum طيف غير نق‎ 
+Incandescence توهج‎ 
+Incident light ساقط‎ 4,2 
+
+
+— 67 — 
+
+
+LIGHT 
+
+
+Indigo 
+
+Infra-red 
+
+Intensity 
+
+Intensity of illumination 
+Inverted 
+
+Invisible 
+
+
+Irrationality of dispersion 
+
+
+Irregular (or diffused) reflection 
+
+
+Iris 
+
+L 
+Lateral inversion 
+Law of inverse squares 
+‘Lens 
+Luminescence 
+Luminiferous ether 
+Luminous 
+Lunar eclipse 
+
+
+Lunar rainbow 
+
+
+Magnification 
+
+Mantle 
+
+Marginal parts 
+Medium 
+
+Mercury vapour lamp 
+Meteorites 
+
+
+— 68 — 
+
+
+UE‏ غير منتظم 
+
+
+انعکاس غير منتظم 
+
+
+LIGHT 
+
+
+الضوء 
+
+
+Micrometer 
+Microscope 
+Minimum deviation 
+Mirage 
+Mirror 
+Monochromatic 
+Myopia 
+
+N 
+Non-luminous 
+Normal 
+Normal eye 
+
+
+Normal vision 
+
+
+Object 
+
+Objective 
+
+Object glasses 
+
+Obliquity 
+
+Ocular 
+
+Opaque 
+
+Ophthalmoscope 
+
+Optical (or magic) lantern 
+Optical bench 
+
+Optic nerve 
+
+
+— 69 — 
+
+
+مقیاس 26H‏ 
+الیکروسکوب - مجھر 
+النهاية الصغرى لازوغان 
+
+
+d» 
+العدسات الشخصية‎ 
+ميل‎ 
+
+
+LIGHT 
+
+
+Path of rays 
+Pinhole camera 
+Penumbra 
+Photometry 
+Phosphorescence 
+Plane mirrors 
+Plane of incidence 
+Plano-concave 
+
+
+Plano-convex 
+Pole 
+
+Polished 
+Potential 
+
+Power of lens 
+Primary rays 
+Principal axis 
+Principal focus 
+Principal section 
+Prism 
+
+
+Prismatic spectrum 
+
+
+Propagation of light 
+
+
+Pupil 
+Pure spectrum 
+
+
+Purple | 
+
+
+الضوء 
+
+
+مسار الأشعة 
+
+
+الخزانة ذات الثقب . 
+
+
+نعاقة شبه Jl‏ 
+قياس الضوء 
+ضیاء فصفوری 
+مزایا مستویة 
+مقعر مسطح 
+حدب مسطح 
+
+
+طيف المنشور 
+
+
+LIGHT 
+
+
+Radiation 
+Rainbow 
+Rarefied 
+Ray 
+
+Real 
+Reflected 
+Reflection 
+
+
+Refraction 
+
+
+Refracting telescope 
+
+
+Refractive index 
+
+
+Refractometer 
+
+
+Refractory oxide 
+
+
+Relative index of refraction 
+
+
+Reversibility of light 
+
+
+Retina 
+
+
+Rectilinear propagation 
+
+
+Regular reflection 
+
+
+Refrangibility 
+
+
+Screen ` 
+Secondary axis 
+Secondary bow 
+Self-luminous 
+
+
+Sensitive 
+
+
+— 71 — 
+
+
+انمکاس 
+
+آنکسار 
+
+مرقب الآتكسار 
+معامل الاتکسار 
+مقياس الاتکسار 
+کید کاسر للضوء 
+
+
+معامل الانکسار النسبى 
+
+
+قابلية رجوع الضوء 
+
+
+e jest 
+اتمكاس منتظم‎ 
+قابلية الاتكسار‎ 
+
+
+file‏ - حاجز - ستار 
+حور ثاثوى 
+
+قوس انوی 
+
+ge‏ نات 
+
+حساس 
+
+
+الضوء 
+
+
+LIGHT 
+Shadow Jb 
+Shadow cone مخروط الثال‎ 
+Slit فتحة‎ 
+Socket Vr 
+Solar eclipse الکسو ف الشسى‎ 
+Solar spectrum طیف سی‎ 
+Spectacles منظار‎ 
+Spectrum ub 
+Spectrum analysis à تحلیل‎ 
+Speculum معدلیة‎ i$ ip 
+Spherical زو غا ن کری‎ 
+
+
+Spherical surface 
+Standard candle 
+Stationary 
+S:eller motion 
+
+
+Symmetrical 
+
+
+Telescope 
+Total reflection 
+Transmission 
+Translucent 
+Transparent 
+
+
+Twilight 
+
+
+Umbra 
+
+
+— وو — 
+
+
+الشمعة العیار یة 
+ابت 
+UI‏ 
+Je‏ 
+
+عرقب - منظار 
+اکا س کی 
+اد 
+
+نصف شفاف 
+a‏ 
+
+
+LIGHT 
+
+
+Ultra-violet 
+Undulation 
+
+
+Undulatory theory 
+
+
+Vacuum 
+Virtual 
+Violet 
+Vision 
+
+
+Vitreons humour 
+
+
+Wave-theory 
+
+
+Wire gauze 
+
+
+Yellow-spot 
+
+
+gy 
+
+
+اس 98 ے 
+
+
+نظر - پصی 
+Jul‏ اازجاي 
+
+
+نظرية الموج 
+
+
+التقطة الصغراء 
+
+
+SOUND Spall 
+
+
+SOUND الصوت‎ 
+A 
+Acoustic pendulum البندول الصوتی‎ 
+Adiabatic elasticity WLI 3, Ul 
+Amplitude سعة التذبذب‎ 
+Antinode 1 بطن‎ 
+B. 
+Beats ضربات‎ 
+0 
+Characteristics of musical sound مبزات الصوت الموسيق‎ 
+Chord EL 
+Circular motion حركة دائرية‎ 
+Compression ٠ تضاغط‎ 
+Concord توافق الأصوا ات‎ 
+Condensation تکائف‎ 
+Curves of displacement منحنيات الازاحة‎ 
+D 
+Damping ربط - ایقاف‎ 
+Detection of sound ادراك الصوت‎ 
+Discord a تنافر‎ 
+E 
+Ear trumpet القرين السمعی‎ 
+Echo صدى‎ 
+Elasticity مروله‎ 
+
+
+— 74 — 
+
+
+SOUND الصوت‎ 
+
+
+F 
+Flute ناى‎ 
+Frecquency الذبذبات فى الثانية)‎ ote) - تردد‎ 
+Fundamental note لغمة آساسة‎ 
+H 05 
+Harmonic analysis FEN 
+Harmonic components توافقیة‎ AG 
+Harmonic motion jy حركة‎ 
+Harmonic vibration تذيذب أو اهازاز توافتی‎ 
+Harmonics of a string اللغمات التوافقية اور‎ 
+1 
+Impulse e 
+Intensity of sound شدة الصوت‎ 
+Intervals مسافات‎ 
+Inverse squares مر بعات عكسية‎ 
+Isochronous 23M متحدة‎ 
+Isothermal elasticity مرولة فى درجة حرارة واحدة‎ 
+L 
+Longitudinal waves موجات طولیة‎ 
+Loudness Je 
+۱ M 
+Manometric capsule CA محفظة » مانومتر‎ 
+Medium bi, 
+Membrane غشاء‎ 
+
+
+Monochord (or sonometer) صونومتر - مقياس الصوت‎ 
+EE عد‎ 
+
+
+SOUND السوت‎ 
+
+
+Mouth-piece مبسم‎ 
+Musical scale موسق‎ e 
+Musical sound صوت موسق‎ 
+N 
+Node عقدة‎ 
+Noise دوی‎ 
+Note ii 
+0 
+Octave الجواب‎ 
+Organpipe أنبوبة أرغونية‎ 
+Overtones نات توافقیة‎ 
+P ` 2 
+Partial d 
+Perception of sound ا حس الصوتی‎ 
+Period مدة التذیذب‎ 
+Periodicity توا ی الأدوار‎ 
+Phase حالة - شکل‎ 
+Phonograph الا ای‎ 
+Pitch درحة‎ 
+. Progressive undulation et توج‎ 
+Prongs of a tuning fork at الشوكة‎ t 
+Propagation of sound انتشار الصوت‎ 
+Pulse دفعة — رجة‎ 
+۹ 
+Quality of sound وع الصوت‎ 
+
+
+— 76 — 
+
+
+SOUND 
+R 
+Rarefaction 
+Resonance 
+Resonator 
+Resounding tube 
+S 
+
+
+Segment of a string 
+Semitone 
+
+Sensitive flame 
+
+Siren 
+
+Sounding tube 
+Sound rays 
+Speaking trumpet 
+Spiral wire 
+Stationary undulation 
+
+
+Stethoscope 
+
+
+رین 
+ib, 3T‏ 
+
+
+أنبوبة Lb‏ الصوت 
+
+
+Jd 
+لصف مقام‎ 
+
+ots طب‎ 
+
+بنت الا 
+
+وبة صوتية 
+
+أثلمة صوتیة 
+
+dey Gel‏ الصوت 
+سلكت حازوی 
+
+ab c 
+
+
+سماعة 
+
+
+Successive configuration of vibration 
+
+
+T 
+Tone 
+Tonometer 
+Transversal waves 
+Tuning fork 
+
+U 
+Unison 
+
+
+— 77 — 
+
+
+الشکیل المتوالى للوتر XI‏ 
+
+
+مقام 
+
+مقياس الننهات الشوى 
+Em‏ 
+شوكة رنانة 
+
+
+اتحاد النغیات 
+
+
+SOUND 
+
+
+V 
+Velocity of sound 
+Vibration (free & forced) 
+
+
+الصوث 
+
+
+تذبذب - اهتزاز (مطلق واضطراری) 
+
+
+Vibrating column of air عمود من المواء منز‎ 
+Vibrating plates $e cil 
+Vocal sounds أصوا ات نطقية‎ 
+Volume elasticity مرونة جمية‎ 
+Ww 
+Wave موجة‎ 
+Wave front مقدم الوجة‎ 
+Wave length طول الوجة‎ 
+
+
+Wave motion 
+
+
+— 738 — 
+
+
+MAGNETISM 
+
+
+MAGNETISM المنناطيسية‎ 
+
+
+Agonic lines 
+Annual variation 
+Armatures 
+Artificial magnet 
+Astatic-needle 
+
+
+Attraction 
+
+
+Coefficient of a magnetism 
+
+
+Coercivity 
+
+
+Consequent poles 
+
+
+Declination 
+Deflection 
+Diamagnetism 
+Dip 
+
+Direct current 
+
+
+Diurnal variations 
+
+
+Earth's magnetism 
+Electro-magnet ٠ 
+
+
+Electro-magnetism 
+
+
+۸ 
+خطوط انعدام SLAY‏ 
+تغیرات سنویة 
+الدروع الغناطیسیة 
+مغناطیس ضناعی 
+الابرة «الاستاتيكة» 
+جذب 
+
+0 
+معامل المغناطيسية 
+قوة المانعة 
+الأقطاب الو على 
+
+
+الانخراف المغناطيسى 
+٠‏ انحراف 
+
+المغناطيسية العكسية 
+
+الميل المغناطيسى 
+
+تیار طردى 
+
+
+day تغيرات‎ 
+
+
+امغناطيسية الأرضية 
+المغناطيس الک بأ 
+اللغناطيسية US‏ بائیة 
+—79— 
+
+
+MAGNETISM 
+
+
+H 
+
+
+Horizontal component ` 
+
+
+Induced magnetism 
+Induced polarity 
+Induction 
+
+Isoclinic lines 
+Isodynamic lines 
+
+
+Isogonic lines 
+Keepers 
+
+
+Lifting power 
+Lines of force 
+
+
+` Lodestone 
+
+
+Magnet ` 
+Magnetic axis 
+Magnetic battery 
+Magnetic curves 
+Magnetic equator 
+
+
+Magnetic field 
+
+
+xS‏ الأفقية 
+
+
+مغناطيسية التأثير 
+توليد الأقطاب بالتأثير 
+
+
+as 
+
+
+خطوط تساوی الیل 
+
+
+خطوط تساوی القوة المغناطيسية 
+
+
+خطوط تساوی SLAY‏ 
+
+
+الحوافظ المفناطيسية 
+
+
+قوة ارفع 
+خطوط القوة . 
+جر الغناطيسن 
+
+
+احور المغناطيسى 
+الغناطیس مركب 
+المنحنيات المغناطيسية 
+
+
+خط الاستواء المغناطيسى 
+
+
+لجال الفناطيسى 
+
+
+MAGNETÍSM امغناطيسة‎ 
+
+
+Magnetic foci البؤرات المغناطسية‎ 
+
+
+2,21 المغناطسية intensity‏ 7 
+خط الزوال الغناطسی meridian‏ 5 
+e‏ المغناطسى saturation‏ » 
+الزوا el‏ المغناطسية storms‏ - 
+
+
+Magnetisation by divided touch القغطس باللمس النفصل‎ 
+7 » double touch الزدوج‎ uel odes 
+7 » Single touch البسیط‎ Jb القغطس‎ 
+
+
+Mariner's compass بيت الابرة‎ 
+Moment of magnet عزم الغناطیس‎ 
+N 
+Natural magnet المغناطيس الطبيعى‎ 
+Neutral line خط الود‎ 
+0 
+Oscillation تذبذب‎ 
+P 
+Paramagnetism المغناطيسية الجذبية‎ 
+Permanent magnet المغناطس الثابت‎ 
+Poles of a magnet قطبا المغناطيس‎ 
+R 
+Repulsion y 
+Retentivity قوۃ الاستيقاء‎ 
+Resultant force الحصلة‎ 
+
+
+— 81 — 6 
+
+
+MAGNETISM المغناطيسية‎ 
+
+
+Secular variations ١ i3 Al التغيرات الدھریة أو‎ 
+Soft iron - حدید مطاوع‎ 
+Strengh of pole شدة القطب المغناطيسى‎ 
+T . 
+Terrestial magnetism المغناطيسية الارضية‎ 
+
+
+— 88 لمم 
+
+
+ELECTRICITY 
+
+
+iA OI 
+
+
+ELECTRICITY الكهربائية‎ 
+
+
+A 
+Amalgamation ملغمة‎ 
+Anion الصاعد ( القطب السالب التكهرب)‎ 
+Anode المصعد‎ 
+Atmospheric electricity & بائية او‎ Ps 
+Atom HE 
+Atomicity الذرية‎ 
+Atomic weight الوزن الذری‎ 
+Ampere « أمبير‎ » 
+Aurora الکاذب‎ I 
+
+B 
+
+
+Bound electricity 
+Breaking a circuit 
+
+Brush discharge 
+Butterfly-net (Faraday's) 
+
+
+0 
+Capacity for heat 
+
+
+الكهر بائية المقيدة 
+فتح الدائرة 
+
+التفریغ الفرجوق 
+
+» فارادای‎ « L ۱ 
+
+
+السعة الحرارية 
+
+
+التوصيل على Sl‏ — الخحزمة المتوالية Cascade arrangement‏ 
+
+
+Cathode 
+
+Charging a body 
+Chemical action 
+Chemica] compounds 
+
+
+— 88 — 
+
+
+DET 
+
+Hos 
+y التفاعل‎ 
+الرکیات الكميائية‎ 
+
+
+ELECTRICITY 
+
+
+Chemical equivalent 
+Commutator 
+
+Compound circuit 
+Condensation . 
+Condenser ١ 
+
+Condensing electroscope 
+Conducting disc 
+Conduction 
+
+Conductor 
+
+Cylinder machine 
+
+
+D 
+
+
+Dead-beat galvanometer 
+Decomposition of a liquid 
+Dielectric 
+
+Differential galvanometer 
+Discharge 
+
+Discharging a body 
+Discharging tongs 
+Disruptive discharge 
+Distribution 
+
+
+Dyne 
+
+
+Electrical capacity 
+Electric current 
+
+
+Electric dynamo 
+
+
+pre 
+AST «aisi 
+اکس التيار‎ 
+الدارة المركية‎ 
+Te 
+مکٹف‎ GET 
+القرص الموصل‎ 
+انتقال التكهرب‎ 
+deret 
+الآلة الاسطوانية.‎ 
+
+
+« الغاوانومتر » المضاعف 
+یل ال 
+
+جم عازل 
+
+« غلوانومتر» التفاضل 
+
+
+ELECTRICITY الكهربائية‎ 
+
+
+Electric motor oh Ex se 
+Electrics الأجسام القابلة اتکهرب‎ 
+Electric telegraph التلغراف الكهر بای‎ 
+Electric whirl E الكهر‎ 7 jul 
+Electrodes أقطاب‎ 
+Electro-gilding oh التذهيب الکهر‎ 
+Electrolysis E التحایل الکیر‎ 
+Electrolytes E أجسام قابلة التحلل آلکهر‎ 
+Electro-metallurgy استخرا اج المادن بالکپر بائية‎ 
+Electrometer انکتروءتر‎ -äh PS مقیاس‎ 
+Electro-motive force (>. القوة الدافعة الكبر بائية )3 . ك‎ 
+Electrophorus . « الكترو فور‎ » 
+Electroplating E الطلاء الکر‎ 
+Electropositive plate القرص الموجب‎ 
+Electro-silvering E Á anal 
+
+
+كشاف الكبر بائية Electroscope‏ 
+الطبع الكبر Electrotyping i E‏ 
+
+
+Equipotential surfaces AL & سطوح منساو‎ 
+Equivalent resistance المقاومة المكافئة‎ 
+Erg « ارغ‎ » 
+Extra current dul تیار‎ 
+F 
+Fork lightning برق منشعب‎ 
+Free electricity مطلقة‎ asl کت‎ 
+Frictional electricity احتکاکة‎ i کر‎ 
+
+
+— 80 — 
+
+
+ELECTRICITY الكهربائية‎ 
+
+
+Galvanometer » jo slide « — مضاعف‎ 
+
+
+Galvanoscope » غاوانوسکوب‎ « 
+Galvano-thermometer 
+
+
+» غاوانوترمومتر > ( لقياس حرارة للتیار الكبر بای ) 
+
+
+Generating-plate قرص مولد‎ 
+Globular lightning برق کروی‎ 
+Glow discharge متوهج‎ & ۳ 
+Gold-leaf-electroscope E 1 کشاف‎ 
+Gravitation cell ` عمود تقل‎ 
+Grouping of cells in series الأعدة على التوای‎ Jes 
+» ” » parallel توصیل الاعدة على التوازى‎ 
+e » — » multipliers 
+
+
+توصيل الأعمدة على التضاعف 
+
+
+H 
+Helix ملف‎ 
+1 
+Ice-pail (Faraday’s) « فارادای‎ « Jo 
+Incandescence c Y] 
+Indicator دليل - مؤشر‎ 
+Induced currents wih الثيارات المنتحة‎ 
+Inducing current FEM 
+Induction currents 1 التيارات التأثير‎ 
+Instantaneous currents وقتیة‎ SLL 
+Insulator Joe 
+
+
+ELECTRICITY i الكهر‎ 
+
+
+Inverse current تیار عکی:‎ 
+Ion دقيقة - أيون - عنصر متكهرب‎ 
+L 
+Law of angular currents & التبارات الزاو‎ o 96 
+Law of sinuous currents قالون التبارات المتعرجة‎ 
+Leyden battery » ليد‎ « à jl 
+Leyden jar » زجاجة ھ ليد‎ 
+Lightning conductor مانعة الصواعق‎ 
+Local action تفاعل موضعى‎ 
+
+M » 
+Magnetic effect التاثير المغناطيسى‎ 
+Mirror galvanometer a الغاوا ومترء ذو‎ « 
+
+N 
+Negative pole قطب سالب‎ 
+Neutralisation تعادل‎ 
+Non-electrics أجسام غير قابلة للتكبرب‎ 
+
+0 * 
+Ohm ee. «او‎ 
+
+
+Pith-ball electroscope تین‎ Ki ذو‎ iy الكشأف‎ 
+
+
+الآلة ذات القرص Plate machine‏ 
+القطب البلاتینی الوجب Platinode‏ 
+استقطاب Polarisation‏ 
+قطب موجب Positive pole‏ 
+
+
+Potential . انکر بای‎ ag 
+
+
+— 87 — 
+
+
+ELECTRICITY i اھر‎ 
+
+
+Primary coil aus ملف‎ 
+Prime conductor ash مستودع الكبر‎ 
+Proof-plane مستوی الاختبار‎ 
+۹ : 
+Quantitative law of electrolysis قانون التجلیل الکی‎ 
+R 
+Receiver المستقبل‎ 
+Relay مدد التيار‎ 
+Residual charge الكبر باء الباقیة‎ 
+Risistance مقاومة‎ 
+Resisting power القوة المقاومة‎ 
+Return shock ۰ صدمة رجعية‎ 
+Rubber of a machine الدالك — مولد الكبر بائية‎ 
+8 
+Seat of charge مقر الشحنة‎ 
+Secondary coil ملف ا وی‎ 
+Self-induction mE at 
+Sheet-lightning basu برق‎ 
+Simple cell b.» 
+Simple circuit — ة سيطة‎ lo 
+Sine galvanometer غاوانومتر» ذو ایب‎ « 
+Slow discharge l +b e» 
+Spark discharge تفر & شرری‎ 
+Specific inductive capacity سعة التاثير النوعية‎ 
+
+
+— 88 — 
+
+
+الكهر ELECTRICITY i‏ 
+القاومة النوعية Specific resistance‏ 
+سلاك حازونى - ماف Spiral‏ 
+
+T 
+Tangent galvanometer JE غلوانومتر » ذو‎ « 
+Torsion balance الى‎ obe 
+Transmitter ge - مرسل‎ 
+U 
+Universal discharger الفرغ العام‎ 
+V 
+Velocity سرعة مستقيمة‎ 
+Volt » قولت‎ « 
+Voltaic arc » قوس « قولتا‎ 
+Voltaic electricity » الكبر بائية « الديناميكية‎ 
+Voltameter » الفلتامتر‎ »* 
+Ww 
+White-heat درجة الحرارة البیضاء‎ 
+Z ۰ 
+Zigzag lightning برق متعرج‎ 
+Zincode القطب ا حارصینی السالب‎ 
+
+
+CHER 
+
+
+— 89 — 
+
+
+» hydrochloríc 
+p hydrocyanic 
+
+
+CHEMISTRY الكيمياء‎ d 
+CHEMISTRY +. عر‎ 
+A 
+Absorption امتصاص‎ 
+Acetate خلات‎ 
+Acetylene استلین‎ 
+Acid حامض‎ 
+„, acetic ULI حامض‎ 
+, arsenic الررنيخيك‎ « 
+.رو‎ arsenious الزرنيخوز‎ « 
+» benzoic c LE » 
+» boracic البوريك‎ » 
+» bromic البروميك‎ » 
+. & butyric الزبديك‎ » 
+» carbonic ونيك‎ K « 
+» chloracetic الكلور. خليك‎ « 
+» chloric الکلور يك‎ « 
+» chromic وميك‎ Kí « 
+» cinnamic القر فة‎ » 
+» citric الليمونيك‎ » 
+» formic dA » 
+» gallic العصفيك‎ « 
+» hydrobromic البرومدر يك‎ » 
+
+
+« الکلور يدر يك 
+» البروسيك 
+
+
+CHEMISTRY الكيمياء‎ d 
+
+
+حامض الفاور يدر يك Acid hydroflouric‏ 
+« الابدرو ود hydriodic d‏ ہر 
+" اليو 5 یک 16 ,» 
+lactic did »‏ » 
+« ا مالیك (تفاحيك) malic‏ » 
+P x‏ تيك Nitric‏ » 
+۰ الازوتوز nitrous‏ , 
+Oleic d »‏ » 
+. » الاکاليك oxalic‏ , 
+
+. . النخليك palmitic‏ » 
+« فوق الكلور يك n perchloric‏ 
+» الفسفور یك Phosphoric‏ » 
+٭. الیتافسفور يك “meta:‏ کے 
+» الأرثوضفوریك ہے » 
+» . البيروفسقوريك pyre‏ — » 
+« فوق العفصيك pyrogalic‏ » 
+6 السلسيك ° Silicic‏ » 
+» . الاستيريك Stearic‏ , 
+« الكبر باك succinic‏ » 
+« .الکبر sulphuric Ai‏ » 
+« الكبر sulphurous m‏ » 
+tannic . Ebb »‏ „ 
+» الطرطر يك tartaric‏ رر 
+» البوليك uric‏ » 
+
+Aerated waters المياه الغازية‎ 
+
+
+ESA T — 
+
+
+CHEMISTRY الكيمياء‎ E 
+
+
+Agate عميق‎ 
+Albumen الزلالية‎ soll 
+
+
+Alcohol J الكحو‎ 
+Alcohol absolute الق‎ J S 
+» amyl JAY « 
+
+
+» ethyl الأثيل‎ « 
+
+» methyl ايى‎ » 
+
+» primary d الاو‎ « 
+Aldehyde Jal 
+Alkali TI 
+Alkali metals & فلزات قاو‎ 
+Alkaline earths قاو يا تأر ضية‎ 
+Allotropy التشكل‎ 
+Allotropic forms صور متشكلة‎ 
+Alum شب‎ 
+Amalgam e 
+Amber کیره مان‎ 
+Ammonia نوشادر‎ 
+Ammonium C gel 
+Amorphous m 
+Amyl del 
+Analytical method ille ia b 
+Anhydrous ul لا‎ 
+Anion آیون موجب التکهرب‎ 
+Anode القطب الموجب — مصعد‎ 
+
+
+— 92 — 
+
+
+CHEMISTRY الکیمیاء‎ » 
+Anomalous NT y 
+Antipyrene E a 
+Apparatus جهاز‎ 
+Aqua regia ماء ملکی‎ 
+Argon أو جون‎ 
+Arsenate زرنیخات‎ 
+Arsenite زرایخیت‎ 
+Asbestos d rr 
+Asbestos platinised AU حر بر ری‎ 
+
+
+m powder 
+5 strings 
+8 wool 
+Asparagin 
+Asphaltum 
+Atom 
+Atomic heat 
+Atomic theory 
+Atomic volume 
+
+
+Atomic weight 
+
+
+Base 
+Basicity of acids 
+Beaker 
+Bleaching 
+Bleaching powder 
+— $8 — 
+
+
+مسجوق ا ریر الصخری 
+خيوط حریر الصخرى 
+
+
+منسوج ا حریر الصخری 
+أسفات 
+
+HE 
+
+حرارة ذرية 
+
+
+EET 
+
+
+m الحجم‎ 
+
+الوزن الڈری 
+
+قاعدة 
+
+فاعدية الأحماض 
+f‏ 
+
+ازالا الألوان - 
+مسحنزق ازالة الألوان 
+
+
+عل الكيمياء CHEMISTRY‏ 
+
+
+Bell-jar اقوس زجاجی‎ 
+Bell-metal فاز النواقیس‎ 
+Benzoate جاویات‎ 
+Bicarbonate oly انی کر‎ 
+Bichromate مات‎ 53 « 
+Biflouride فلورور‎ « 
+Bisulphate cb af « 
+Bisulphide كبر يتور‎ » 
+Bisulphite  - ca كير‎ « 
+Bitartrate طرطرات‎ ٤ 
+Blowpipe وری‎ 
+Bone black خم حیوانی‎ 
+Borate ورات‎ 
+Brass أصفر‎ m 
+Bromide 23432. 
+Bromine بردم‎ 
+Bronze yy 
+Bubble فقاعة‎ 
+Burner - مصباح‎ 
+Burning احتراق‎ 
+Butyrate c 5 
+0 
+
+
+Calcite ok 
+Caltination تکلیس‎ 
+
+
+معدن الکلمین !+ Calmine‏ 
+
+
+CHEMISTRY 
+
+
+e‏ الكيمياء 
+
+
+Carbide 
+Carbohydrate 
+Carbon 
+Carbonate 
+Carbon tioxide 
+Carbon monoxide 
+Casein 
+
+Catalyser 
+Catalysis 
+Catalytic agent 
+Caustic potash 
+Caustic soda 
+Cellulose 
+
+Chalk 
+Chalybeate waters 
+Charcoal 
+
+
+Chemical action 
+
+
+» affinity 
+" change 
+5 conduct 
+
+
+T equation 
+
+
+» nomenclature 
+
+
+Chloride 
+Chlorate 
+Chlorine 
+
+
+PS 
+
+مائيات الكربون 
+کربون : 
+كريونات 
+
+it‏ کسید الكر بون 
+أول اکسید آلکر بون 
+كاسيين 
+
+مور بالملامسة 
+
+التأثيز بالملامسة 
+
+عامل مساعد 
+ET £u‏ 
+
+صوداکاو & 
+
+أنسجة خاوية 
+طباشير 
+ميأة حديدية 
+
+غم ا حشب 
+تفاع لکیمیانی 
+الألفة الكيميائية 
+TNNT‏ 
+الخاضية الكيميائية 
+امعادلة الكيميائية 
+aac‏ الكيميائية 
+Dig‏ 
+
+کلورات" . 
+كلور ؛ 
+
+
+CHEMISTRY 
+Choking 
+Chromate 
+Chrome alum 
+Citrate 
+Clay 
+Coal 
+Coal gas 
+Coefficient 
+Combination 
+Combining weight 
+Combustible 
+Combustion 
+Compound 
+
+5 binary 
+
+5 definite 
+
+E stable 
+
+Concentrated 
+Condensation 
+Copper turnings 
+Gotton wool 
+Crucible 
+Crystallisation 
+
+
+Crystals 
+
+
+خانق 
+کرومات 
+شب الكروم 
+
+
+أنحاد 
+
+الوزن الاتحادی 
+قابل للاحتراق 
+احتراق 
+
+Sy 
+
+
+مركب مزدوج 
+
+
+CHEMISTRY 
+
+
+Decantation 
+Decomposition 
+Deflagrating spoon 
+Delivery tube 
+Deliquescent 
+Density 
+
+Density absolute 
+Density relative 
+Deposition 
+Dessicator 
+Detection 
+
+Dextrin 
+Dextro-tartaric acid 
+Diabisic 
+
+Dialysis 
+
+Diamond 
+Diffusion 
+Dilatometer 
+Dilute 
+
+Dispersion 
+Dispersion equivalent 
+Displacement 
+
+
+Displacement (upward) 
+
+
+92 
+
+
+مض الطرطر يك الهينى 
+
+Gt‏ الفاعدية 
+
+التحليل الفشایی 
+
+NU 
+
+انتشار 
+
+مقیاس القدد 
+
+تفریق 
+
+مكافىء التفریق 
+
+ازاحة 
+
+ازاحة الى ‘Yel‏ 
+7 
+
+
+CHEMISTRY الكيمياء‎ d 
+
+
+Dissociation e 
+Dissolve ذاب‎ 
+Dutch metal فاز هوا لاندى‎ 
+Ductile ۱ ۱ Jed قابل‎ 
+Distillation E 
+Distillation (fractional) dy تقطير‎ 
+Distillation (destructive) تقطیر مبید‎ 
+Divalent: .  ؤفاكتلا‎ a 
+Dolomite ` ۰. » دایت‎ « 
+E 
+.Earthen ware خزف‎ 
+Effervescence ob? 
+Efflorescence تزهر‎ 
+
+
+Electro-chemical equivalent E آلکیمیای الكهر‎ NC 
+
+
+Electro-coppering a التتحیس آلکهر‎ 
+
+
+قطبا العمود حلل Electrodes‏ 
+التذهيب الكهر Electro-gilding oh‏ 
+استخراج المعادن بالكهر بائية -metallurgy‏ » 
+التتكيل الکھر s, -nickeling E‏ 
+الطلاء الكهر بای plating‏ ,» 
+
+
+الطبع “typing T‏ » 
+flo‏ الکھر Electrolysis di‏ 
+أجسام قابلة التحلیل آلکهر بای Electrolytes‏ 
+
+: سے‎ dice 
+
+
+CHEMISTRY هم الكيمياء‎ 
+Epsom salt T ملح‎ 
+Element Je 
+Emulsion مستحلب‎ 
+Equivalence تكافؤ‎ 
+Equivalent weight الوزن اككانىء‎ 
+Estimation an 
+Ethylene أثلين‎ 
+Evaporation تخیر ب تصعید‎ 
+"Evolution My 
+Experiment 4 جر‎ 
+Exit-tube CF 
+
+F 
+Fat دهن‎ 
+Felspar فلرسبأات'‎ 
+"Fermentation ' اخمار‎ 
+Ferric حديديك‎ 
+Ferricyanide حدیدیسیانور‎ 
+Ferrocyanide حدیدوسیاور‎ 
+‘Ferrous حدیدوز‎ 
+Film قشرة + طبقة - غشاء‎ 
+Filtration ce تر‎ 
+Filter paper c ورق تر‎ 
+Flame " مب‎ 
+Flame test wo اختبار‎ 
+
+
+CHEMISTRY عل اللكيمياء‎ 
+Flask als - دورق‎ 
+Flask (distilling) التقطير‎ 415 
+Flat flame طب عر يض‎ 
+Flint صوان‎ 
+Flowers of sulphur زهر الكبر بت‎ 
+Flouride فاورور‎ 
+Foam A) 
+T'orceps ملقط‎ 
+Formula قانون‎ 
+
+Chain formula de o» 
+Constitution formula بن‎ al « 
+Graphic formula du » 
+Empirical formula Ji » 
+Molecular formula "T 
+Structural formula SA a 
+Formate c 
+
+
+Fractional crystallisation 
+Fragment 
+
+Freezing mixture 
+Funnel 
+
+
+Furnace 
+
+
+Galena 
+Gas 
+
+
+bz‏ »برد 
+"s‏ 
+تنور - انون 
+cti»‏ 
+غاز 
+
+
+CHEMISTRY الكيياء‎ de 
+
+
+Gas carbon المعوجات‎ e 
+Gas-tight منة الغاز‎ das لا‎ 
+Gelatin الحلاتين‎ 
+German silver فضة ألانية‎ 
+Glucose العنب‎ re 
+Gluten os stl 
+Glycerine جلسرین‎ 
+Gold capsules محافظ ذهية‎ 
+Granite cal dl مر‎ 
+Graphite الجرافيت‎ 
+Grease نحم‎ 
+Grinding مق‎ 
+Gun: metal فاز مداقم‎ 
+Gum & 
+Gutta percha مطاط‎ 
+Gypsum uit 
+H 
+
+Halogen e dy 
+Halogen derivatives شتقات مولد الملح‎ 
+
+Heating a body ed eed 
+Heat of formation حرارة التكوين‎ 
+Heat of neutralization حرارة التعادل‎ 
+Helium هيليوم‎ 
+Homologeous series سلدلة منشابہة‎ 
+Hydracid مش ایدروجینی‎ 
+
+
+— 101 — 
+
+
+Jo‏ الکییاء 
+
+
+CHEMISTRY 
+
+
+Hydrates 
+Hydrocarbons 
+Hydrogen 
+Hydrogen peroxide 
+Hydrogen sulphide 
+Hydroxide 
+
+Hypo phosphate 
+
+
+Ignition 
+Inactive 
+Incandescence 
+Indestructibility of matter 
+Infusible 
+Ingredients 
+Intensify 
+Interaction 
+Iodide 
+
+Iodine 
+
+Ion 
+
+Isomeric 
+
+
+Isomerism 
+
+
+Jar 
+
+
+"Jasper 
+
+
+— 102 — 
+
+
+مائیات 
+
+ادر $4 ونات 
+
+ایدروجین 
+
+فوق کسید الايدروجين 
+كبر یتور الایدروجین 
+اد رکید 
+
+نحت فوسفات 
+
+
+اشعال 
+غير فعال 
+
+وهج 
+
+عدم فناء المادة 
+غيرقابل للانصهار 
+مرکبات 
+
+
+TI 
+
+
+CHEMISTRY الکیمیاء‎ Jo 
+
+
+الكاولين أو الطفل الصینی " Kaolin‏ 
+
+أبون سالب التكهرب Kation‏ 
+
+Kinetic energy ا رکا‎ ab 
+
+Kinetic theory Ci 3 نظر‎ 
+L 
+
+
+Lamp black 
+
+
+Lactose e سکر‎ 
+
+
+Lather ET 
+Law قانون‎ 
+Law of constant (or definite) proportion 
+ْ قانون النسب الثابتة‎ 
+Lead رصاص‎ 
+Lime جير‎ 
+quick-lime yd E 
+slaked-lime ۱ [n جير‎ 
+Lime kiln aM ین‎ 
+Limestone ۱ aue 
+Lime-water M 
+Liquefaction of gases الغازات‎ dus 
+Litmus عباد الشمس‎ tne 
+Litharge رتك ذهی‎ 
+Lixivation شعاف - تشر یب‎ 
+Loam خصية‎ i y 
+Luminous, مفىء - مشتعل‎ 
+Lustre T 
+
+
+— 108 — 
+
+
+CHEMISTRY الكيمياء‎ Jo 
+M 
+Magnesia مغنیسیا‎ 
+Magnesium مخلسيوم‎ ۱ 
+Magnesite مغلسيت‎ 
+Magnetite مغتلیت‎ 
+Malleable قابل للطرق‎ 
+Marble ر خام‎ 
+Marsh gas (methane) cL غاز‎ 
+
+
+Mass 
+
+Massaction 
+
+Matter 
+
+Melting point 
+
+Membrane 
+
+Membrane permeable 
+Membrane semi permeable 
+Mercury 
+
+
+Mercuric chloride 
+
+
+غشاء شه Mu‏ 
+
+
+b. 
+
+
+رہق 
+PENT‏ 
+
+
+كاورور الزئبقو رأوا الکلو مل Mercurous chloride (calomel)‏ 
+
+
+Metal 
+
+Metalloid 
+
+Mica 
+
+Mild alkalies 
+Minium (or red lead) 
+Mixture 
+
+
+— 104 — 
+
+
+فاز 
+
+gh 
+
+OL‏ خفينة 
+
+منیوم ( رصاص (zl‏ 
+مخاوط 
+
+
+CHEMISTRY 
+
+
+Jo‏ الکییاء 
+
+
+Moisture 
+
+Molecular volume 
+Molecular weight 
+Molecule 
+Monatomic 
+Monovalent 
+Mono-basic 
+
+Mortar 
+
+Multiple proportions 
+
+
+Nascent 
+Neutralization 
+Nitrate 
+
+Nitric oxide 
+Nitride 
+
+Nitrite 
+
+Nitre (or salt-petre) 
+Nitrobenzene 
+
+
+Nitrogen 
+
+
+رطوابة 
+
+"ys e 
+Ht! الوزن‎ 
+جزیء‎ 
+
+أحادی الذرة 
+Yl uel‏ 
+أعادی القاعدیة 
+ملاط 
+
+النسب الضاعفة 
+
+
+حدیث - ولید 
+تعادل 
+
+أزوتات 
+
+اکسید الأزوتيك 
+5 
+
+أزوتوت 
+
+ملح البارود 
+obs‏ البنزين 
+
+
+ازوت - نتروجين 
+
+
+Nitrogen pentoxide (or nitric anhydride) 
+جامس اکسید الأزوت - أندرید الأزوتيك‎ 
+
+
+Nitrogen peroxide 
+Nitrogen trioxide 
+Nitrotoluence 
+Nitrous oxide 
+Non-metal 
+— 105 — 
+
+
+فوق ا کسید الأزوت 
+IO‏ کسید الازوت 
+نترات التولین 
+
+ا کسید الأزوتوز 
+
+
+CHEMISTRY الکیبیاء‎ qe 
+
+
+oil IE 
+Oil linseed زیت بذرالكتان‎ 
+Oil mineral i زیت معدئی‎ 
+Cil olive زیت الزیتون‎ 
+Oil winter green زیت حشيشة البتول‎ 
+Oil wood زیت خشی‎ 
+Oleate زيتات‎ 
+Oleate acidic T نید‎ | 
+Oleate basic قاعدی‎ T 
+Opal Ji 
+Organic substances مواد عضوبة‎ 
+Orifice فوهة‎ 
+Oxalate اکالات‎ 
+Oxide كسيد‎ 
+Oxidation تآکد‎ 
+Oxidising agent عامل .التأکسد‎ 
+Oxyaeid حامض اکسيدي‎ 
+Oxygen اکیحین‎ 
+Oxygen derivatives مشتقات الاکسیحین‎ 
+Ozone Ó 95! 
+Ozonised ۱ Ó ذو أزو‎ 
+. P 
+Paraffin پرافین‎ 
+Particle gue Gol نقطة‎ 
+
+
+— 106 — 
+
+
+CHEMISTRY 
+
+
+Pearl-ash 
+Pentavalent 
+Periodicity 
+Perforated 
+Permanganate 
+Peroxide 
+Persulphate 
+Petroleum 
+Phase rule 
+Phenol 
+Phenomenon 
+
+
+Phosphate 
+
+
+Phosphine (or phosphoretted hydrogen) 
+
+
+Phosphonium salts 
+
+
+Phosphorus 
+Physical change 
+
+
+Pinch-cock 
+
+
+Pipe-clay triangle 
+
+
+Pipette 
+Plaster of Paris 
+
+
+Platinum 
+
+
+Platinum sponge 
+
+
+Polyatomic 
+
+
+Polymeric 
+
+
+فسفین - ایدروجین Je‏ 
+
+
+CHEMISTRY 
+
+
+Porcelain 
+Potash 
+Potassium 
+Powder 
+Precipitate 
+Preparation 
+Pressure 
+
+i ام0 ی‎ 6 
+" critical 
+5 osmotic 
+Process 
+
+» Of boiling 
+» of cooling 
+» Of heating 
+» of melting 
+» Of refining 
+» Oof weighing 
+Pumice stone 
+Purification 
+
+
+Pyrolusite 
+
+
+Pyrophosphate 
+
+
+Quarts 
+
+
+Quick-lime 
+
+
+» التبريد 
+
+« اللسخین 
+
+eil »‏ أو الانمہار 
+
+» التكرير 
+
+> الوزن 
+
+جر خفاف 
+
+البيرولسيت ( ثانى کسید النغنیز) 
+بیروفسفات 
+
+
+آلکورس 
+الجير الى 
+
+
+-— 108 — 
+
+
+CHEMISTRY Lu م‎ 
+
+
+R 
+Rate معدل‎ 
+Reaction تفاعل‎ 
+Reaction direct التفاعل الباشر‎ 
+Receiver مستودع‎ 
+Reciprocal weights الأوزان المتبادلة‎ 
+Red-hot مسخن الى درجة الاجرار‎ 
+Reducing agent عامل»الاختزال‎ 
+Reduction Joe 
+Refraction ASi 
+Replacement احلال‎ 
+Residue رکاز‎ 
+Retort معوجة‎ 
+Retort stand حامل المعوجة‎ 
+Reversible للاسکاس‎ n 
+Roasting lal 
+Roll sulphur کبر یت العمود‎ 
+Rust [m 
+
+S 
+Sal-ammoniac ملح النوشادر‎ 
+Salicy late سلسیلات‎ 
+Salt ملح‎ 
+Salt acid war ملح‎ 
+Salt basic f ملح قاعدی‎ 
+Salt double ملح مزدوج‎ 
+
+
+— 109 — 
+
+
+CHEMİSİRY الکیمیاء‎ je 
+
+
+Salt normal 
+Saturation 
+Separation (or isolation) ` 
+Silica 
+
+Silicate 
+
+Silicon 
+
+Soaked 
+
+Soda 
+
+Sodium 
+
+Solube 
+
+Solubility curves 
+Solubility product 
+Solute 
+
+Solution 
+
+Solvent 
+
+Source 
+
+Sourness 
+Spectrum 
+Spectrum analysis 
+Spectrum solar 
+Spoon 
+
+Spoon deflagrating 
+Standard ۱ 
+
+
+Standard strong 
+
+
+صودیوم 
+
+قابل للزو بان 
+
+خطوط ly‏ لقابلية الذو بان 
+ثابت الذوبان 
+
+مذاب 
+
+
+محاول 
+
+
+— 110 — 
+
+
+CHEMISTRY 
+
+
+Standard weak 
+Starch 
+
+Stearate 
+
+Steel 
+
+Stop-cock 
+
+Stopper 
+
+Sulphate 
+
+Sulphide 
+
+Sulphite 
+
+Sulphur 
+
+Sulphur dioxide 
+Sulphur trioxide 
+Supernatant liquid 
+Supersaturated 
+Surface tension 
+Suspended matter 
+Synthesis 
+
+System 
+
+System asymmetric 
+
+
+l System crystal 
+
+
+Tallow 
+Tannate 
+
+
+Tartrate 
+
+
+ix pile 
+
+
+ادة — فدا 
+سداده t‏ 
+
+
+انی | کید الكبريت 
+ثالث ا کید | بر بت 
+
+
+مجوعة 
+
+
+Endl‏ الباوری 
+
+
+—11— 
+
+
+CHEMISTRY 
+
+
+Temperature 
+Temperature absolute 
+Temperature kindling 
+Temperature means 
+Temporary 
+
+Test 
+
+Test dry 
+
+Test flame 
+
+Test wet 
+
+
+Tetravalent 
+
+
+Thermo-chemical method 
+
+
+Tin 
+Tinstone 
+'Tin-ware 
+Tongs 
+Transition point 
+Transmutation 
+Transmutation apparent 
+Trivalent 
+Tube 
+. » delivery 
+» indiarubber 
+n text 
+» » holder 
+ne U. 
+
+
+سد 119 — 
+
+
+SH عل‎ 
+
+
+درجة الحرارة 
+
+درجة الرارة المطلقة 
+درجة حرارة الاشتعال 
+درجة الحرارة التوسطة 
+مؤقت 
+
+E 
+
+GILT الاختبار‎ 
+TET 
+
+الاختہار الرطبى 
+
+TY‏ التكافؤ 
+
+الطر یقة الكيميائية sh‏ ية 
+قصدير 
+
+حجر القصدير 
+
+صلیح 
+
+. ba 
+
+abs‏ الانتقال 
+
+
+حویل 
+
+
+CHEMISTRY 
+
+
+Turbid 
+
+
+Twin crystals 
+
+
+Vaseline 
+
+_ Valency 
+Vaporisation 
+Vapour 
+Volatile 
+Volatility 
+
+
+Volume 
+
+
+Volumetric composition 
+
+
+Ww 
+
+Water 
+
+» hard 
+
+» rain 
+
+» sea 
+. ,و‎ Soft 
+
+» Spring 
+“ 4 proof 
+
+» gas 
+
+
+Water of crystallization 
+Weighing 
+
+Wire 
+
+Wire gauze 
+
+
+CHEMISTRY , الکیمیا‎ e 
+
+
+Wire spiral سلك حاز ونی‎ 
+Weighing (doud/e) وزن عزدوج‎ 
+X 
+Xlnon زاون‎ 
+Y 
+Yeast HT 
+Z 
+Zinc خارصین‎ 
+Zinc blend کبر بتور الخارصين المعدنى‎ 
+
+
+— 114 — 
+
+
+CHEMICAL SYMBOLS 
+
+
+الرموز الكيميائية 
+
+
+Chemical Symbols الرموز الكيميائية‎ 
+
+
+(3) | 1 
+(3) آلومینیوم‎ | K. 
+
+
+زرنيخ (ر) 
+ذھب (ذ) 
+
+بار بوم ( با ) 
+بزموت )3( 
+بروم (x‏ 
+كربون )3( 
+کلسیوم (E)‏ 
+کدیوم (کد) 
+کلور (كل ) 
+ESETI‏ 
+کروم ( کر ) 
+ناس (نح) 
+فلور (فل) 
+حدید (ح) 
+ایدروجين (ید) 
+زثبق (سیه) 
+
+
+EET Ed 
+
+
+Mg. 
+
+
+— 115 — 
+
+
+CE 
+(و)‎ ZI 
+(U) ماغنیسیوم‎ ` 
+منغنيز (م)‎ 
+أزوت (ز)‎ 
+(Le) صوديوم‎ 
+(=) نكل‎ 
+)۱( أكسيجين‎ 
+فسفور(فو)‎ 
+(v) رصاص‎ 
+بلاتین (بلا)‎ 
+کبریت (كب)‎ 
+(o) أتيمون‎ 
+سيليسيوم (س)‎ 
+قصدیر (ق)‎ 
+(J) ots 
+خارصین (خ)‎ 
+
+
